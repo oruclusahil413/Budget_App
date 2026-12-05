@@ -26,3 +26,6 @@ print(w.withdraw_operation(myaccount1))
 print("Son balans:",myaccount1.total_balance)
 print("Kredit borcu:",myaccount1.total_debts_loan)
 print("Kredit siyahısı:",myaccount1.loan_list)
+
+
+print()
