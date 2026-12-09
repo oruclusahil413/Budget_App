@@ -1,0 +1,651 @@
+transfer_number,date,day_of_month,days_left_in_month,bank_name,account_type,op_type,category,amount,commission_rate,commission_paid,interest_rate,initial_balance,balance_before,balance_after,savings_balance,total_debts_loan,loan_provider,tags,predicted_next_month_balance,needed_loan
+TRN-1001,2025-01-01,1,30,Unibank,CardAccount,deposit,Bonus,235.71,0.015,0.00,0.055,350.00,350.00,585.71,600.00,0.00,None,income;bonus,248.39,0
+TRN-1002,2025-01-02,2,29,Unibank,MainAccount,withdraw,Entertainment,28.26,0.015,0.42,0.055,350.00,585.71,557.03,600.00,0.00,None,leisure;weekend,304.45,0
+TRN-1003,2025-01-02,2,29,Unibank,MainAccount,deposit,Freelance,196.66,0.015,0.00,0.055,350.00,557.03,753.69,600.00,0.00,None,income;side,394.35,0
+TRN-1004,2025-01-04,4,27,Kapital Bank,MainAccount,withdraw,Healthcare,146.48,0.010,1.46,0.000,350.00,753.69,605.75,600.00,0.00,None,medical;urgent,403.38,0
+TRN-1005,2025-01-04,4,27,Kapital Bank,CardAccount,loan,Rent,306.24,0.010,0.00,0.000,350.00,605.75,299.51,600.00,306.24,ManaTO,housing;monthly,154.89,1
+TRN-1006,2025-01-04,4,27,Kapital Bank,MainAccount,withdraw,Healthcare,98.75,0.010,0.99,0.000,350.00,299.51,199.77,600.00,306.24,None,medical;urgent,-74.70,1
+TRN-1007,2025-01-04,4,27,Kapital Bank,MainAccount,withdraw,Transport,31.46,0.010,0.31,0.000,350.00,199.77,168.00,600.00,306.24,None,commute;daily,-78.92,1
+TRN-1008,2025-01-04,4,27,ABB,MainAccount,withdraw,Transport,136.78,0.012,1.64,0.065,350.00,168.00,29.58,600.00,306.24,None,commute;daily,-102.00,1
+TRN-1009,2025-01-04,4,27,Pasha Bank,MainAccount,withdraw,Shopping,26.55,0.008,0.21,0.050,350.00,29.58,2.82,600.00,306.24,None,retail;lifestyle,-267.52,1
+TRN-1010,2025-01-05,5,26,ABB,MainAccount,withdraw,Healthcare,24.61,0.012,0.30,0.065,350.00,2.82,-22.09,600.00,306.24,None,medical;urgent,-184.55,1
+TRN-1011,2025-01-06,6,25,ABB,MainAccount,deposit,Freelance,308.61,0.012,0.00,0.065,350.00,-22.09,286.52,600.00,306.24,None,income;side,56.65,0
+TRN-1012,2025-01-06,6,25,Pasha Bank,CardAccount,deposit,Bonus,206.93,0.008,0.00,0.050,350.00,286.52,493.45,600.00,306.24,None,income;bonus,256.87,0
+TRN-1013,2025-01-08,8,23,ABB,MainAccount,transfer_to_savings,Savings,169.83,0.012,2.04,0.065,350.00,493.45,321.58,769.83,306.24,None,saving;transfer,52.29,0
+TRN-1014,2025-01-08,8,23,Kapital Bank,MainAccount,loan_repayment,LoanPayment,90.49,0.010,0.90,0.000,350.00,321.58,230.19,769.83,215.75,ExpressKredit,debt;repayment,-26.01,1
+TRN-1015,2025-01-08,8,23,ABB,MainAccount,deposit,Salary,1106.14,0.012,0.00,0.065,350.00,230.19,1336.33,769.83,215.75,None,income;monthly,1029.50,0
+TRN-1016,2025-01-08,8,23,ABB,MainAccount,loan,Utilities,173.84,0.012,0.00,0.065,350.00,1336.33,1162.49,769.83,389.59,ExpressKredit,urgent;bill,1083.61,1
+TRN-1017,2025-01-09,9,22,ABB,MainAccount,loan_repayment,LoanPayment,109.34,0.012,1.31,0.065,350.00,1162.49,1051.84,769.83,280.25,BankLoan,debt;repayment,783.42,0
+TRN-1018,2025-01-10,10,21,Kapital Bank,MainAccount,loan_repayment,LoanPayment,162.05,0.010,1.62,0.000,350.00,1051.84,888.17,769.83,118.20,BankLoan,debt;repayment,832.08,0
+TRN-1019,2025-01-10,10,21,Pasha Bank,CardAccount,loan,Emergency,278.33,0.008,0.00,0.050,350.00,888.17,609.84,769.83,396.53,ManaTO,urgent;personal,515.40,1
+TRN-1020,2025-01-12,12,19,Unibank,CardAccount,loan_repayment,LoanPayment,168.81,0.015,2.53,0.055,350.00,609.84,438.50,769.83,227.72,BankLoan,debt;repayment,318.03,0
+TRN-1021,2025-01-13,13,18,Pasha Bank,MainAccount,loan,Rent,285.19,0.008,0.00,0.050,350.00,438.50,153.31,769.83,512.91,ExpressKredit,housing;monthly,112.72,1
+TRN-1022,2025-01-13,13,18,Unibank,MainAccount,deposit,Salary,1513.54,0.015,0.00,0.055,350.00,153.31,1666.85,769.83,512.91,None,income;monthly,1538.83,0
+TRN-1023,2025-01-13,13,18,ABB,CardAccount,withdraw,Transport,33.43,0.012,0.40,0.065,350.00,1666.85,1633.02,769.83,512.91,None,commute;daily,1477.41,0
+TRN-1024,2025-01-13,13,18,Pasha Bank,MainAccount,loan_repayment,LoanPayment,195.78,0.008,1.57,0.050,350.00,1633.02,1435.67,769.83,317.13,OneClick,debt;repayment,1299.74,0
+TRN-1025,2025-01-14,14,17,Unibank,CardAccount,deposit,Bonus,444.58,0.015,0.00,0.055,350.00,1435.67,1880.25,769.83,317.13,None,income;bonus,1752.82,0
+TRN-1026,2025-01-14,14,17,Kapital Bank,CardAccount,loan_repayment,LoanPayment,130.91,0.010,1.31,0.000,350.00,1880.25,1748.03,769.83,186.22,ExpressKredit,debt;repayment,1731.52,0
+TRN-1027,2025-01-15,15,16,ABB,MainAccount,deposit,Salary,1736.19,0.012,0.00,0.065,350.00,1748.03,3484.22,769.83,186.22,None,income;monthly,3465.47,0
+TRN-1028,2025-01-15,15,16,ABB,CardAccount,deposit,Freelance,312.18,0.012,0.00,0.065,350.00,3484.22,3796.40,769.83,186.22,None,income;side,3796.08,0
+TRN-1029,2025-01-16,16,15,Unibank,CardAccount,withdraw,Food,215.38,0.015,3.23,0.055,350.00,3796.40,3577.79,769.83,186.22,None,grocery;daily,3474.12,0
+TRN-1030,2025-01-16,16,15,Kapital Bank,MainAccount,loan_repayment,LoanPayment,186.22,0.010,1.86,0.000,350.00,3577.79,3389.71,769.83,0.00,OneClick,debt;repayment,3213.78,0
+TRN-1031,2025-01-16,16,15,Pasha Bank,MainAccount,transfer_to_savings,Savings,299.53,0.008,2.40,0.050,350.00,3389.71,3087.78,1069.36,0.00,None,saving;transfer,2948.01,0
+TRN-1032,2025-01-16,16,15,ABB,MainAccount,deposit,Refund,318.88,0.012,0.00,0.065,350.00,3087.78,3406.66,1069.36,0.00,None,cashback;refund,3281.06,0
+TRN-1033,2025-01-16,16,15,Kapital Bank,MainAccount,withdraw,Utilities,23.45,0.010,0.23,0.000,350.00,3406.66,3382.98,1069.36,0.00,None,bill;monthly,3141.16,0
+TRN-1034,2025-01-18,18,13,Kapital Bank,MainAccount,withdraw,Entertainment,56.25,0.010,0.56,0.000,350.00,3382.98,3326.17,1069.36,0.00,None,leisure;weekend,3114.84,0
+TRN-1035,2025-01-19,19,12,Unibank,SavingsAccount,transfer_to_savings,Savings,350.87,0.015,5.26,0.055,350.00,3326.17,2970.04,1420.23,0.00,None,saving;transfer,2767.17,0
+TRN-1036,2025-01-20,20,11,Kapital Bank,SavingsAccount,transfer_to_savings,EmergencyFund,124.98,0.010,1.25,0.000,350.00,2970.04,2843.81,1545.21,0.00,None,saving;reserve,2666.03,0
+TRN-1037,2025-01-21,21,10,Pasha Bank,MainAccount,withdraw,Utilities,174.77,0.008,1.40,0.050,350.00,2843.81,2667.64,1545.21,0.00,None,bill;monthly,2680.66,0
+TRN-1038,2025-01-21,21,10,Kapital Bank,MainAccount,deposit,Salary,987.24,0.010,0.00,0.000,350.00,2667.64,3654.88,1545.21,0.00,None,income;monthly,3566.26,0
+TRN-1039,2025-01-22,22,9,Pasha Bank,MainAccount,withdraw,Shopping,108.08,0.008,0.86,0.050,350.00,3654.88,3545.94,1545.21,0.00,None,retail;lifestyle,3546.29,0
+TRN-1040,2025-01-24,24,7,Unibank,MainAccount,withdraw,Food,94.55,0.015,1.42,0.055,350.00,3545.94,3449.97,1545.21,0.00,None,grocery;daily,3362.08,0
+TRN-1041,2025-01-25,25,6,Unibank,MainAccount,withdraw,Utilities,50.23,0.015,0.75,0.055,350.00,3449.97,3398.99,1545.21,0.00,None,bill;monthly,3372.79,0
+TRN-1042,2025-01-25,25,6,Kapital Bank,CardAccount,deposit,Refund,96.88,0.010,0.00,0.000,350.00,3398.99,3495.87,1545.21,0.00,None,cashback;refund,3449.78,0
+TRN-1043,2025-01-26,26,5,Unibank,CardAccount,withdraw,Shopping,179.68,0.015,2.70,0.055,350.00,3495.87,3313.49,1545.21,0.00,None,retail;lifestyle,3382.10,0
+TRN-1044,2025-01-27,27,4,Unibank,CardAccount,withdraw,Food,146.95,0.015,2.20,0.055,350.00,3313.49,3164.34,1545.21,0.00,None,grocery;daily,3156.30,0
+TRN-1045,2025-01-28,28,3,Unibank,CardAccount,transfer_to_savings,Savings,108.21,0.015,1.62,0.055,350.00,3164.34,3054.51,1653.42,0.00,None,saving;transfer,3040.13,0
+TRN-1046,2025-01-28,28,3,Kapital Bank,MainAccount,deposit,Refund,319.76,0.010,0.00,0.000,350.00,3054.51,3374.27,1653.42,0.00,None,cashback;refund,3273.22,0
+TRN-1047,2025-01-28,28,3,Unibank,CardAccount,transfer_to_savings,EmergencyFund,374.28,0.015,5.61,0.055,350.00,3374.27,2994.38,2027.70,0.00,None,saving;reserve,3060.86,0
+TRN-1048,2025-01-28,28,3,ABB,MainAccount,withdraw,Shopping,156.28,0.012,1.88,0.065,350.00,2994.38,2836.22,2027.70,0.00,None,retail;lifestyle,2887.96,0
+TRN-1049,2025-01-28,28,3,Pasha Bank,MainAccount,deposit,Freelance,98.87,0.008,0.00,0.050,350.00,2836.22,2935.09,2027.70,0.00,None,income;side,2848.37,0
+TRN-1050,2025-01-30,30,1,Unibank,MainAccount,withdraw,Entertainment,164.50,0.015,2.47,0.055,350.00,2935.09,2768.12,2027.70,0.00,None,leisure;weekend,2656.08,0
+TRN-1051,2025-01-31,31,0,ABB,CardAccount,withdraw,Food,20.53,0.012,0.25,0.065,350.00,2768.12,2747.34,2027.70,0.00,None,grocery;daily,2756.07,0
+TRN-1052,2025-02-02,2,26,Kapital Bank,MainAccount,deposit,Salary,1666.21,0.010,0.00,0.000,350.00,2747.34,4413.55,2027.70,0.00,None,income;monthly,4091.05,0
+TRN-1053,2025-02-03,3,25,Unibank,MainAccount,withdraw,Healthcare,190.98,0.015,2.86,0.055,350.00,4413.55,4219.71,2027.70,0.00,None,medical;urgent,3996.23,0
+TRN-1054,2025-02-03,3,25,Kapital Bank,MainAccount,withdraw,Entertainment,134.85,0.010,1.35,0.000,350.00,4219.71,4083.51,2027.70,0.00,None,leisure;weekend,3918.24,0
+TRN-1055,2025-02-03,3,25,Pasha Bank,CardAccount,withdraw,Healthcare,132.57,0.008,1.06,0.050,350.00,4083.51,3949.88,2027.70,0.00,None,medical;urgent,3758.53,0
+TRN-1056,2025-02-03,3,25,ABB,MainAccount,deposit,Freelance,247.62,0.012,0.00,0.065,350.00,3949.88,4197.50,2027.70,0.00,None,income;side,3949.83,0
+TRN-1057,2025-02-05,5,23,ABB,MainAccount,withdraw,Shopping,37.48,0.012,0.45,0.065,350.00,4197.50,4159.57,2027.70,0.00,None,retail;lifestyle,4018.36,0
+TRN-1058,2025-02-06,6,22,Pasha Bank,MainAccount,withdraw,Transport,205.09,0.008,1.64,0.050,350.00,4159.57,3952.84,2027.70,0.00,None,commute;daily,3898.49,0
+TRN-1059,2025-02-06,6,22,Unibank,MainAccount,withdraw,Shopping,140.44,0.015,2.11,0.055,350.00,3952.84,3810.29,2027.70,0.00,None,retail;lifestyle,3655.30,0
+TRN-1060,2025-02-07,7,21,Unibank,CardAccount,deposit,Salary,1383.87,0.015,0.00,0.055,350.00,3810.29,5194.16,2027.70,0.00,None,income;monthly,5032.25,0
+TRN-1061,2025-02-07,7,21,Kapital Bank,MainAccount,withdraw,Transport,194.98,0.010,1.95,0.000,350.00,5194.16,4997.23,2027.70,0.00,None,commute;daily,4936.13,0
+TRN-1062,2025-02-08,8,20,ABB,MainAccount,withdraw,Transport,43.13,0.012,0.52,0.065,350.00,4997.23,4953.58,2027.70,0.00,None,commute;daily,4888.69,0
+TRN-1063,2025-02-09,9,19,ABB,MainAccount,withdraw,Entertainment,216.61,0.012,2.60,0.065,350.00,4953.58,4734.37,2027.70,0.00,None,leisure;weekend,4670.79,0
+TRN-1064,2025-02-09,9,19,Unibank,MainAccount,withdraw,Healthcare,181.59,0.015,2.72,0.055,350.00,4734.37,4550.06,2027.70,0.00,None,medical;urgent,4349.39,0
+TRN-1065,2025-02-11,11,17,Unibank,MainAccount,deposit,Freelance,121.98,0.015,0.00,0.055,350.00,4550.06,4672.04,2027.70,0.00,None,income;side,4647.76,0
+TRN-1066,2025-02-11,11,17,Kapital Bank,CardAccount,loan,Electronics,198.61,0.010,0.00,0.000,350.00,4672.04,4473.43,2027.70,198.61,OneClick,installment;purchase,4402.69,1
+TRN-1067,2025-02-11,11,17,Kapital Bank,CardAccount,withdraw,Transport,116.14,0.010,1.16,0.000,350.00,4473.43,4356.13,2027.70,198.61,None,commute;daily,4159.43,0
+TRN-1068,2025-02-12,12,16,Unibank,MainAccount,loan_repayment,LoanPayment,174.40,0.015,2.62,0.055,350.00,4356.13,4179.11,2027.70,24.21,ManaTO,debt;repayment,3924.07,0
+TRN-1069,2025-02-12,12,16,Kapital Bank,CardAccount,deposit,Bonus,206.55,0.010,0.00,0.000,350.00,4179.11,4385.66,2027.70,24.21,None,income;bonus,4248.96,0
+TRN-1070,2025-02-14,14,14,Pasha Bank,MainAccount,withdraw,Food,25.80,0.008,0.21,0.050,350.00,4385.66,4359.65,2027.70,24.21,None,grocery;daily,4359.09,0
+TRN-1071,2025-02-14,14,14,Kapital Bank,CardAccount,withdraw,Transport,132.33,0.010,1.32,0.000,350.00,4359.65,4226.00,2027.70,24.21,None,commute;daily,4026.99,0
+TRN-1072,2025-02-16,16,12,Kapital Bank,CardAccount,loan_repayment,LoanPayment,24.21,0.010,0.24,0.000,350.00,4226.00,4201.55,2027.70,0.00,ManaTO,debt;repayment,4222.26,0
+TRN-1073,2025-02-17,17,11,Kapital Bank,MainAccount,deposit,Freelance,246.75,0.010,0.00,0.000,350.00,4201.55,4448.30,2027.70,0.00,None,income;side,4330.29,0
+TRN-1074,2025-02-19,19,9,Pasha Bank,MainAccount,withdraw,Entertainment,167.39,0.008,1.34,0.050,350.00,4448.30,4279.57,2027.70,0.00,None,leisure;weekend,4333.03,0
+TRN-1075,2025-02-19,19,9,Kapital Bank,MainAccount,withdraw,Utilities,215.00,0.010,2.15,0.000,350.00,4279.57,4062.42,2027.70,0.00,None,bill;monthly,4084.83,0
+TRN-1076,2025-02-19,19,9,Pasha Bank,MainAccount,withdraw,Food,47.67,0.008,0.38,0.050,350.00,4062.42,4014.37,2027.70,0.00,None,grocery;daily,4067.48,0
+TRN-1077,2025-02-20,20,8,Pasha Bank,MainAccount,withdraw,Healthcare,191.45,0.008,1.53,0.050,350.00,4014.37,3821.39,2027.70,0.00,None,medical;urgent,3852.29,0
+TRN-1078,2025-02-20,20,8,ABB,MainAccount,withdraw,Utilities,175.35,0.012,2.10,0.065,350.00,3821.39,3643.94,2027.70,0.00,None,bill;monthly,3485.13,0
+TRN-1079,2025-02-21,21,7,Unibank,MainAccount,transfer_to_savings,Savings,119.85,0.015,1.80,0.055,350.00,3643.94,3522.29,2147.55,0.00,None,saving;transfer,3590.77,0
+TRN-1080,2025-02-22,22,6,ABB,MainAccount,deposit,Bonus,437.19,0.012,0.00,0.065,350.00,3522.29,3959.48,2147.55,0.00,None,income;bonus,4023.74,0
+TRN-1081,2025-02-22,22,6,Kapital Bank,CardAccount,withdraw,Food,148.61,0.010,1.49,0.000,350.00,3959.48,3809.38,2147.55,0.00,None,grocery;daily,3745.97,0
+TRN-1082,2025-02-22,22,6,ABB,MainAccount,transfer_to_savings,EmergencyFund,172.90,0.012,2.07,0.065,350.00,3809.38,3634.41,2320.45,0.00,None,saving;reserve,3600.95,0
+TRN-1083,2025-02-23,23,5,ABB,MainAccount,withdraw,Food,34.22,0.012,0.41,0.065,350.00,3634.41,3599.78,2320.45,0.00,None,grocery;daily,3699.29,0
+TRN-1084,2025-02-24,24,4,Kapital Bank,MainAccount,withdraw,Entertainment,212.13,0.010,2.12,0.000,350.00,3599.78,3385.53,2320.45,0.00,None,leisure;weekend,3303.21,0
+TRN-1085,2025-02-24,24,4,Unibank,MainAccount,deposit,Refund,147.16,0.015,0.00,0.055,350.00,3385.53,3532.69,2320.45,0.00,None,cashback;refund,3591.03,0
+TRN-1086,2025-02-24,24,4,Pasha Bank,CardAccount,loan,Utilities,234.82,0.008,0.00,0.050,350.00,3532.69,3297.87,2320.45,234.82,ExpressKredit,urgent;bill,3195.19,1
+TRN-1087,2025-02-26,26,2,Unibank,MainAccount,withdraw,Food,119.18,0.015,1.79,0.055,350.00,3297.87,3176.90,2320.45,234.82,None,grocery;daily,3257.66,0
+TRN-1088,2025-02-28,28,0,Kapital Bank,CardAccount,withdraw,Food,209.26,0.010,2.09,0.000,350.00,3176.90,2965.55,2320.45,234.82,None,grocery;daily,3094.16,0
+TRN-1089,2025-03-02,2,29,ABB,CardAccount,loan_repayment,LoanPayment,126.07,0.012,1.51,0.065,350.00,2965.55,2837.97,2320.45,108.75,BankLoan,debt;repayment,2559.54,0
+TRN-1090,2025-03-02,2,29,ABB,MainAccount,loan_repayment,LoanPayment,108.75,0.012,1.30,0.065,350.00,2837.97,2727.92,2320.45,0.00,OneClick,debt;repayment,2527.61,0
+TRN-1091,2025-03-04,4,27,ABB,MainAccount,withdraw,Shopping,125.07,0.012,1.50,0.065,350.00,2727.92,2601.35,2320.45,0.00,None,retail;lifestyle,2251.96,0
+TRN-1092,2025-03-05,5,26,ABB,MainAccount,loan,Emergency,250.46,0.012,0.00,0.065,350.00,2601.35,2350.89,2320.45,250.46,ExpressKredit,urgent;personal,2173.69,1
+TRN-1093,2025-03-06,6,25,ABB,MainAccount,deposit,Refund,249.44,0.012,0.00,0.065,350.00,2350.89,2600.33,2320.45,250.46,None,cashback;refund,2405.85,0
+TRN-1094,2025-03-08,8,23,Kapital Bank,MainAccount,deposit,Bonus,330.41,0.010,0.00,0.000,350.00,2600.33,2930.74,2320.45,250.46,None,income;bonus,2786.13,0
+TRN-1095,2025-03-10,10,21,ABB,MainAccount,loan_repayment,LoanPayment,150.92,0.012,1.81,0.065,350.00,2930.74,2778.01,2320.45,99.54,OneClick,debt;repayment,2697.28,0
+TRN-1096,2025-03-11,11,20,Kapital Bank,MainAccount,loan_repayment,LoanPayment,99.54,0.010,1.00,0.000,350.00,2778.01,2677.47,2320.45,0.00,ExpressKredit,debt;repayment,2616.90,0
+TRN-1097,2025-03-11,11,20,Unibank,CardAccount,withdraw,Shopping,97.03,0.015,1.46,0.055,350.00,2677.47,2578.98,2320.45,0.00,None,retail;lifestyle,2459.02,0
+TRN-1098,2025-03-12,12,19,Kapital Bank,CardAccount,transfer_to_savings,EmergencyFund,223.03,0.010,2.23,0.000,350.00,2578.98,2353.72,2543.48,0.00,None,saving;reserve,2138.10,0
+TRN-1099,2025-03-13,13,18,Unibank,CardAccount,withdraw,Food,173.47,0.015,2.60,0.055,350.00,2353.72,2177.65,2543.48,0.00,None,grocery;daily,1963.74,0
+TRN-1100,2025-03-14,14,17,Pasha Bank,CardAccount,withdraw,Food,127.06,0.008,1.02,0.050,350.00,2177.65,2049.57,2543.48,0.00,None,grocery;daily,2032.79,0
+TRN-1101,2025-03-16,16,15,Unibank,MainAccount,withdraw,Shopping,38.00,0.015,0.57,0.055,350.00,2049.57,2011.00,2543.48,0.00,None,retail;lifestyle,1888.95,0
+TRN-1102,2025-03-16,16,15,ABB,MainAccount,withdraw,Shopping,138.66,0.012,1.66,0.065,350.00,2011.00,1870.68,2543.48,0.00,None,retail;lifestyle,1817.38,0
+TRN-1103,2025-03-17,17,14,Pasha Bank,MainAccount,withdraw,Entertainment,103.64,0.008,0.83,0.050,350.00,1870.68,1766.21,2543.48,0.00,None,leisure;weekend,1570.18,0
+TRN-1104,2025-03-18,18,13,Pasha Bank,MainAccount,deposit,Refund,120.35,0.008,0.00,0.050,350.00,1766.21,1886.56,2543.48,0.00,None,cashback;refund,1722.81,0
+TRN-1105,2025-03-19,19,12,ABB,MainAccount,withdraw,Entertainment,111.77,0.012,1.34,0.065,350.00,1886.56,1773.45,2543.48,0.00,None,leisure;weekend,1616.05,0
+TRN-1106,2025-03-20,20,11,Pasha Bank,SavingsAccount,transfer_to_savings,EmergencyFund,132.07,0.008,1.06,0.050,350.00,1773.45,1640.32,2675.55,0.00,None,saving;reserve,1517.50,0
+TRN-1107,2025-03-20,20,11,Unibank,MainAccount,withdraw,Utilities,41.67,0.015,0.63,0.055,350.00,1640.32,1598.02,2675.55,0.00,None,bill;monthly,1487.94,0
+TRN-1108,2025-03-20,20,11,Kapital Bank,MainAccount,withdraw,Healthcare,54.93,0.010,0.55,0.000,350.00,1598.02,1542.54,2675.55,0.00,None,medical;urgent,1441.05,0
+TRN-1109,2025-03-21,21,10,ABB,CardAccount,withdraw,Entertainment,107.84,0.012,1.29,0.065,350.00,1542.54,1433.41,2675.55,0.00,None,leisure;weekend,1245.22,0
+TRN-1110,2025-03-22,22,9,Pasha Bank,CardAccount,withdraw,Shopping,200.02,0.008,1.60,0.050,350.00,1433.41,1231.79,2675.55,0.00,None,retail;lifestyle,1192.99,0
+TRN-1111,2025-03-22,22,9,Unibank,MainAccount,withdraw,Entertainment,89.88,0.015,1.35,0.055,350.00,1231.79,1140.56,2675.55,0.00,None,leisure;weekend,945.65,0
+TRN-1112,2025-03-22,22,9,ABB,CardAccount,loan,Electronics,363.72,0.012,0.00,0.065,350.00,1140.56,776.84,2675.55,363.72,BankLoan,installment;purchase,725.66,1
+TRN-1113,2025-03-23,23,8,Kapital Bank,MainAccount,withdraw,Transport,101.53,0.010,1.02,0.000,350.00,776.84,674.29,2675.55,363.72,None,commute;daily,494.13,0
+TRN-1114,2025-03-23,23,8,ABB,MainAccount,withdraw,Shopping,162.08,0.012,1.94,0.065,350.00,674.29,510.27,2675.55,363.72,None,retail;lifestyle,549.21,0
+TRN-1115,2025-03-24,24,7,Kapital Bank,MainAccount,withdraw,Entertainment,15.66,0.010,0.16,0.000,350.00,510.27,494.45,2675.55,363.72,None,leisure;weekend,421.34,0
+TRN-1116,2025-03-26,26,5,Unibank,MainAccount,loan_repayment,LoanPayment,70.35,0.015,1.06,0.055,350.00,494.45,423.04,2675.55,293.37,BankLoan,debt;repayment,309.61,0
+TRN-1117,2025-03-27,27,4,ABB,MainAccount,withdraw,Utilities,105.49,0.012,1.27,0.065,350.00,423.04,316.28,2675.55,293.37,None,bill;monthly,253.41,0
+TRN-1118,2025-03-27,27,4,Pasha Bank,CardAccount,withdraw,Shopping,62.98,0.008,0.50,0.050,350.00,316.28,252.80,2675.55,293.37,None,retail;lifestyle,120.91,0
+TRN-1119,2025-03-27,27,4,Unibank,MainAccount,deposit,Salary,1799.92,0.015,0.00,0.055,350.00,252.80,2052.72,2675.55,293.37,None,income;monthly,1993.21,0
+TRN-1120,2025-03-27,27,4,Unibank,MainAccount,transfer_to_savings,Savings,382.36,0.015,5.74,0.055,350.00,2052.72,1664.62,3057.91,293.37,None,saving;transfer,1564.45,0
+TRN-1121,2025-03-28,28,3,Unibank,MainAccount,deposit,Freelance,79.13,0.015,0.00,0.055,350.00,1664.62,1743.75,3057.91,293.37,None,income;side,1779.00,0
+TRN-1122,2025-03-29,29,2,Kapital Bank,MainAccount,deposit,Bonus,418.41,0.010,0.00,0.000,350.00,1743.75,2162.16,3057.91,293.37,None,income;bonus,2070.46,0
+TRN-1123,2025-03-29,29,2,Unibank,MainAccount,withdraw,Utilities,212.59,0.015,3.19,0.055,350.00,2162.16,1946.38,3057.91,293.37,None,bill;monthly,1838.57,0
+TRN-1124,2025-03-29,29,2,Unibank,MainAccount,withdraw,Entertainment,152.24,0.015,2.28,0.055,350.00,1946.38,1791.86,3057.91,293.37,None,leisure;weekend,1913.57,0
+TRN-1125,2025-03-30,30,1,Pasha Bank,SavingsAccount,transfer_to_savings,Savings,85.67,0.008,0.69,0.050,350.00,1791.86,1705.50,3143.58,293.37,None,saving;transfer,1785.57,0
+TRN-1126,2025-03-31,31,0,Unibank,MainAccount,deposit,Salary,1212.48,0.015,0.00,0.055,350.00,1705.50,2917.98,3143.58,293.37,None,income;monthly,2913.64,0
+TRN-1127,2025-04-01,1,29,ABB,MainAccount,deposit,Bonus,154.43,0.012,0.00,0.065,350.00,2917.98,3072.41,3143.58,293.37,None,income;bonus,2819.33,0
+TRN-1128,2025-04-02,2,28,Pasha Bank,CardAccount,deposit,Bonus,372.45,0.008,0.00,0.050,350.00,3072.41,3444.86,3143.58,293.37,None,income;bonus,3310.61,0
+TRN-1129,2025-04-03,3,27,Kapital Bank,MainAccount,withdraw,Healthcare,119.57,0.010,1.20,0.000,350.00,3444.86,3324.09,3143.58,293.37,None,medical;urgent,3150.21,0
+TRN-1130,2025-04-04,4,26,Pasha Bank,CardAccount,withdraw,Healthcare,134.42,0.008,1.08,0.050,350.00,3324.09,3188.59,3143.58,293.37,None,medical;urgent,2934.61,0
+TRN-1131,2025-04-04,4,26,Kapital Bank,CardAccount,loan,Utilities,197.62,0.010,0.00,0.000,350.00,3188.59,2990.97,3143.58,490.99,BankLoan,urgent;bill,2715.81,1
+TRN-1132,2025-04-04,4,26,Pasha Bank,MainAccount,deposit,Refund,144.28,0.008,0.00,0.050,350.00,2990.97,3135.25,3143.58,490.99,None,cashback;refund,2927.71,0
+TRN-1133,2025-04-04,4,26,ABB,MainAccount,loan_repayment,LoanPayment,103.22,0.012,1.24,0.065,350.00,3135.25,3030.79,3143.58,387.77,KreditEvi,debt;repayment,2781.68,0
+TRN-1134,2025-04-05,5,25,ABB,MainAccount,deposit,Freelance,66.54,0.012,0.00,0.065,350.00,3030.79,3097.33,3143.58,387.77,None,income;side,2959.25,0
+TRN-1135,2025-04-06,6,24,Pasha Bank,CardAccount,deposit,Freelance,254.09,0.008,0.00,0.050,350.00,3097.33,3351.42,3143.58,387.77,None,income;side,3201.81,0
+TRN-1136,2025-04-06,6,24,Pasha Bank,MainAccount,deposit,Salary,983.75,0.008,0.00,0.050,350.00,3351.42,4335.17,3143.58,387.77,None,income;monthly,4071.00,0
+TRN-1137,2025-04-07,7,23,Kapital Bank,MainAccount,transfer_to_savings,EmergencyFund,243.72,0.010,2.44,0.000,350.00,4335.17,4089.01,3387.30,387.77,None,saving;reserve,3866.32,0
+TRN-1138,2025-04-08,8,22,ABB,MainAccount,withdraw,Shopping,66.89,0.012,0.80,0.065,350.00,4089.01,4021.32,3387.30,387.77,None,retail;lifestyle,3782.20,0
+TRN-1139,2025-04-09,9,21,Unibank,CardAccount,transfer_to_savings,Savings,117.04,0.015,1.76,0.055,350.00,4021.32,3902.52,3504.34,387.77,None,saving;transfer,3803.44,0
+TRN-1140,2025-04-09,9,21,ABB,CardAccount,withdraw,Entertainment,135.33,0.012,1.62,0.065,350.00,3902.52,3765.57,3504.34,387.77,None,leisure;weekend,3731.81,0
+TRN-1141,2025-04-09,9,21,Kapital Bank,CardAccount,loan,Electronics,162.80,0.010,0.00,0.000,350.00,3765.57,3602.77,3504.34,550.57,ManaTO,installment;purchase,3495.43,1
+TRN-1142,2025-04-09,9,21,Kapital Bank,CardAccount,transfer_to_savings,EmergencyFund,294.10,0.010,2.94,0.000,350.00,3602.77,3305.73,3798.44,550.57,None,saving;reserve,3041.33,0
+TRN-1143,2025-04-09,9,21,Pasha Bank,CardAccount,loan_repayment,LoanPayment,136.11,0.008,1.09,0.050,350.00,3305.73,3168.53,3798.44,414.46,BankLoan,debt;repayment,2999.28,0
+TRN-1144,2025-04-10,10,20,ABB,CardAccount,loan_repayment,LoanPayment,87.87,0.012,1.05,0.065,350.00,3168.53,3079.61,3798.44,326.59,BankLoan,debt;repayment,2820.41,0
+TRN-1145,2025-04-10,10,20,Unibank,SavingsAccount,transfer_to_savings,Savings,103.10,0.015,1.55,0.055,350.00,3079.61,2974.96,3901.54,326.59,None,saving;transfer,2903.97,0
+TRN-1146,2025-04-10,10,20,ABB,MainAccount,loan_repayment,LoanPayment,67.77,0.012,0.81,0.065,350.00,2974.96,2906.38,3901.54,258.82,BankLoan,debt;repayment,2780.09,0
+TRN-1147,2025-04-12,12,18,Kapital Bank,MainAccount,deposit,Refund,179.66,0.010,0.00,0.000,350.00,2906.38,3086.04,3901.54,258.82,None,cashback;refund,2932.57,0
+TRN-1148,2025-04-14,14,16,Pasha Bank,MainAccount,loan,Utilities,313.37,0.008,0.00,0.050,350.00,3086.04,2772.67,3901.54,572.19,ManaTO,urgent;bill,2772.52,1
+TRN-1149,2025-04-15,15,15,Kapital Bank,MainAccount,withdraw,Food,42.98,0.010,0.43,0.000,350.00,2772.67,2729.26,3901.54,572.19,None,grocery;daily,2528.69,0
+TRN-1150,2025-04-15,15,15,Unibank,MainAccount,deposit,Refund,179.66,0.015,0.00,0.055,350.00,2729.26,2908.92,3901.54,572.19,None,cashback;refund,2821.75,0
+TRN-1151,2025-04-16,16,14,ABB,CardAccount,loan_repayment,LoanPayment,156.04,0.012,1.87,0.065,350.00,2908.92,2751.01,3901.54,416.15,BankLoan,debt;repayment,2531.23,0
+TRN-1152,2025-04-17,17,13,Kapital Bank,MainAccount,deposit,Freelance,171.79,0.010,0.00,0.000,350.00,2751.01,2922.80,3901.54,416.15,None,income;side,2839.33,0
+TRN-1153,2025-04-17,17,13,Kapital Bank,MainAccount,withdraw,Utilities,25.00,0.010,0.25,0.000,350.00,2922.80,2897.55,3901.54,416.15,None,bill;monthly,2711.85,0
+TRN-1154,2025-04-19,19,11,ABB,MainAccount,withdraw,Entertainment,203.45,0.012,2.44,0.065,350.00,2897.55,2691.66,3901.54,416.15,None,leisure;weekend,2596.73,0
+TRN-1155,2025-04-19,19,11,Pasha Bank,MainAccount,transfer_to_savings,EmergencyFund,225.17,0.008,1.80,0.050,350.00,2691.66,2464.69,4126.71,416.15,None,saving;reserve,2384.51,0
+TRN-1156,2025-04-19,19,11,Unibank,MainAccount,deposit,Refund,267.71,0.015,0.00,0.055,350.00,2464.69,2732.40,4126.71,416.15,None,cashback;refund,2681.90,0
+TRN-1157,2025-04-19,19,11,Unibank,CardAccount,loan_repayment,LoanPayment,199.94,0.015,3.00,0.055,350.00,2732.40,2529.46,4126.71,216.21,KreditEvi,debt;repayment,2471.55,0
+TRN-1158,2025-04-20,20,10,Kapital Bank,MainAccount,deposit,Refund,323.98,0.010,0.00,0.000,350.00,2529.46,2853.44,4126.71,216.21,None,cashback;refund,2697.44,0
+TRN-1159,2025-04-22,22,8,Pasha Bank,MainAccount,withdraw,Shopping,213.50,0.008,1.71,0.050,350.00,2853.44,2638.23,4126.71,216.21,None,retail;lifestyle,2577.13,0
+TRN-1160,2025-04-23,23,7,Pasha Bank,CardAccount,loan,Utilities,400.21,0.008,0.00,0.050,350.00,2638.23,2238.02,4126.71,616.42,KreditEvi,urgent;bill,2169.66,1
+TRN-1161,2025-04-24,24,6,Pasha Bank,MainAccount,withdraw,Shopping,180.85,0.008,1.45,0.050,350.00,2238.02,2055.72,4126.71,616.42,None,retail;lifestyle,2033.25,0
+TRN-1162,2025-04-25,25,5,Pasha Bank,MainAccount,loan_repayment,LoanPayment,98.49,0.008,0.79,0.050,350.00,2055.72,1956.44,4126.71,517.93,BankLoan,debt;repayment,2027.47,0
+TRN-1163,2025-04-25,25,5,Unibank,MainAccount,loan,Rent,244.64,0.015,0.00,0.055,350.00,1956.44,1711.80,4126.71,762.57,OneClick,housing;monthly,1689.28,1
+TRN-1164,2025-04-26,26,4,Pasha Bank,MainAccount,deposit,Salary,1083.20,0.008,0.00,0.050,350.00,1711.80,2795.00,4126.71,762.57,None,income;monthly,2789.29,0
+TRN-1165,2025-04-26,26,4,ABB,MainAccount,deposit,Refund,77.64,0.012,0.00,0.065,350.00,2795.00,2872.64,4126.71,762.57,None,cashback;refund,2981.39,0
+TRN-1166,2025-04-27,27,3,Kapital Bank,MainAccount,transfer_to_savings,Savings,243.29,0.010,2.43,0.000,350.00,2872.64,2626.92,4370.00,762.57,None,saving;transfer,2506.59,0
+TRN-1167,2025-04-29,29,1,Unibank,MainAccount,withdraw,Food,146.02,0.015,2.19,0.055,350.00,2626.92,2478.71,4370.00,762.57,None,grocery;daily,2391.78,0
+TRN-1168,2025-05-01,1,30,ABB,MainAccount,deposit,Bonus,295.42,0.012,0.00,0.065,350.00,2478.71,2774.13,4370.00,762.57,None,income;bonus,2529.40,0
+TRN-1169,2025-05-03,3,28,Pasha Bank,MainAccount,loan_repayment,LoanPayment,107.54,0.008,0.86,0.050,350.00,2774.13,2665.73,4370.00,655.03,ExpressKredit,debt;repayment,2444.96,0
+TRN-1170,2025-05-05,5,26,Kapital Bank,CardAccount,deposit,Bonus,420.44,0.010,0.00,0.000,350.00,2665.73,3086.17,4370.00,655.03,None,income;bonus,2975.86,0
+TRN-1171,2025-05-06,6,25,ABB,MainAccount,loan,Electronics,387.19,0.012,0.00,0.065,350.00,3086.17,2698.98,4370.00,1042.22,KreditEvi,installment;purchase,2562.51,1
+TRN-1172,2025-05-07,7,24,Pasha Bank,MainAccount,loan,Rent,288.50,0.008,0.00,0.050,350.00,2698.98,2410.48,4370.00,1330.72,KreditEvi,housing;monthly,2176.24,1
+TRN-1173,2025-05-08,8,23,Pasha Bank,MainAccount,withdraw,Transport,192.62,0.008,1.54,0.050,350.00,2410.48,2216.32,4370.00,1330.72,None,commute;daily,2165.63,0
+TRN-1174,2025-05-09,9,22,Kapital Bank,CardAccount,withdraw,Utilities,189.76,0.010,1.90,0.000,350.00,2216.32,2024.66,4370.00,1330.72,None,bill;monthly,1828.57,0
+TRN-1175,2025-05-09,9,22,ABB,CardAccount,withdraw,Healthcare,201.82,0.012,2.42,0.065,350.00,2024.66,1820.42,4370.00,1330.72,None,medical;urgent,1616.35,0
+TRN-1176,2025-05-11,11,20,Kapital Bank,MainAccount,withdraw,Food,36.51,0.010,0.37,0.000,350.00,1820.42,1783.54,4370.00,1330.72,None,grocery;daily,1754.19,0
+TRN-1177,2025-05-11,11,20,ABB,MainAccount,withdraw,Shopping,30.94,0.012,0.37,0.065,350.00,1783.54,1752.23,4370.00,1330.72,None,retail;lifestyle,1708.05,0
+TRN-1178,2025-05-11,11,20,Unibank,MainAccount,withdraw,Shopping,192.90,0.015,2.89,0.055,350.00,1752.23,1556.44,4370.00,1330.72,None,retail;lifestyle,1528.33,0
+TRN-1179,2025-05-13,13,18,Unibank,MainAccount,loan,Electronics,218.50,0.015,0.00,0.055,350.00,1556.44,1337.94,4370.00,1549.22,BankLoan,installment;purchase,1240.40,1
+TRN-1180,2025-05-14,14,17,ABB,CardAccount,withdraw,Entertainment,89.80,0.012,1.08,0.065,350.00,1337.94,1247.06,4370.00,1549.22,None,leisure;weekend,1068.06,0
+TRN-1181,2025-05-15,15,16,Pasha Bank,MainAccount,loan_repayment,LoanPayment,85.22,0.008,0.68,0.050,350.00,1247.06,1161.16,4370.00,1464.00,KreditEvi,debt;repayment,1174.46,0
+TRN-1182,2025-05-17,17,14,Unibank,SavingsAccount,transfer_to_savings,Savings,205.29,0.015,3.08,0.055,350.00,1161.16,952.79,4575.29,1464.00,None,saving;transfer,901.17,0
+TRN-1183,2025-05-19,19,12,Unibank,MainAccount,loan_repayment,LoanPayment,94.01,0.015,1.41,0.055,350.00,952.79,857.37,4575.29,1369.99,KreditEvi,debt;repayment,751.66,0
+TRN-1184,2025-05-20,20,11,Kapital Bank,CardAccount,withdraw,Entertainment,153.18,0.010,1.53,0.000,350.00,857.37,702.66,4575.29,1369.99,None,leisure;weekend,537.78,0
+TRN-1185,2025-05-22,22,9,Kapital Bank,MainAccount,loan_repayment,LoanPayment,142.96,0.010,1.43,0.000,350.00,702.66,558.27,4575.29,1227.03,OneClick,debt;repayment,496.14,0
+TRN-1186,2025-05-22,22,9,Kapital Bank,MainAccount,loan_repayment,LoanPayment,118.94,0.010,1.19,0.000,350.00,558.27,438.14,4575.29,1108.09,ManaTO,debt;repayment,484.35,0
+TRN-1187,2025-05-23,23,8,Pasha Bank,MainAccount,loan,Emergency,125.85,0.008,0.00,0.050,350.00,438.14,312.29,4575.29,1233.94,KreditEvi,urgent;personal,390.96,1
+TRN-1188,2025-05-24,24,7,ABB,CardAccount,withdraw,Shopping,154.97,0.012,1.86,0.065,350.00,312.29,155.46,4575.29,1233.94,None,retail;lifestyle,99.31,0
+TRN-1189,2025-05-25,25,6,ABB,SavingsAccount,transfer_to_savings,EmergencyFund,73.66,0.012,0.88,0.065,350.00,155.46,80.92,4648.95,1233.94,None,saving;reserve,-61.28,1
+TRN-1190,2025-05-26,26,5,Pasha Bank,MainAccount,withdraw,Entertainment,85.38,0.008,0.68,0.050,350.00,80.92,-5.14,4648.95,1233.94,None,leisure;weekend,-87.75,1
+TRN-1191,2025-05-26,26,5,ABB,CardAccount,loan,Rent,196.07,0.012,0.00,0.065,350.00,-5.14,-201.21,4452.88,1430.01,ExpressKredit,housing;monthly,-130.14,1
+TRN-1192,2025-05-27,27,4,Unibank,CardAccount,loan,Rent,391.49,0.015,0.00,0.055,350.00,-201.21,-592.70,4061.39,1821.50,KreditEvi,housing;monthly,-537.25,1
+TRN-1193,2025-05-28,28,3,Kapital Bank,CardAccount,transfer_to_savings,Savings,57.25,0.010,0.57,0.000,350.00,-592.70,-650.52,4118.64,1821.50,None,saving;transfer,-613.02,1
+TRN-1194,2025-05-29,29,2,Kapital Bank,MainAccount,withdraw,Healthcare,145.73,0.010,1.46,0.000,350.00,-650.52,-797.71,4118.64,1821.50,None,medical;urgent,-851.30,1
+TRN-1195,2025-05-29,29,2,Pasha Bank,CardAccount,loan,Electronics,356.33,0.008,0.00,0.050,350.00,-797.71,-1154.04,3762.31,2177.83,ManaTO,installment;purchase,-1045.44,1
+TRN-1196,2025-05-30,30,1,ABB,MainAccount,withdraw,Utilities,52.17,0.012,0.63,0.065,350.00,-1154.04,-1206.84,3762.31,2177.83,None,bill;monthly,-1122.98,1
+TRN-1197,2025-05-31,31,0,ABB,MainAccount,withdraw,Transport,184.40,0.012,2.21,0.065,350.00,-1206.84,-1393.45,3762.31,2177.83,None,commute;daily,-1444.07,1
+TRN-1198,2025-06-01,1,29,Pasha Bank,MainAccount,loan,Electronics,381.48,0.008,0.00,0.050,350.00,-1393.45,-1774.93,3380.83,2559.31,BankLoan,installment;purchase,-1881.45,1
+TRN-1199,2025-06-02,2,28,Kapital Bank,MainAccount,loan,Rent,438.54,0.010,0.00,0.000,350.00,-1774.93,-2213.47,2942.29,2997.85,ExpressKredit,housing;monthly,-2472.71,1
+TRN-1200,2025-06-04,4,26,Pasha Bank,MainAccount,loan,Utilities,259.18,0.008,0.00,0.050,350.00,-2213.47,-2472.65,2683.11,3257.03,KreditEvi,urgent;bill,-2655.82,1
+TRN-1201,2025-06-05,5,25,ABB,CardAccount,loan,Emergency,265.02,0.012,0.00,0.065,350.00,-2472.65,-2737.67,2418.09,3522.05,ExpressKredit,urgent;personal,-2831.43,1
+TRN-1202,2025-06-05,5,25,ABB,MainAccount,deposit,Freelance,240.77,0.012,0.00,0.065,350.00,-2737.67,-2496.90,2418.09,3522.05,None,income;side,-2657.84,1
+TRN-1203,2025-06-06,6,24,Pasha Bank,MainAccount,withdraw,Transport,146.34,0.008,1.17,0.050,350.00,-2496.90,-2644.41,2418.09,3522.05,None,commute;daily,-2936.91,1
+TRN-1204,2025-06-06,6,24,Unibank,MainAccount,deposit,Bonus,498.57,0.015,0.00,0.055,350.00,-2644.41,-2145.84,2418.09,3522.05,None,income;bonus,-2438.49,1
+TRN-1205,2025-06-06,6,24,Kapital Bank,MainAccount,withdraw,Utilities,91.62,0.010,0.92,0.000,350.00,-2145.84,-2238.38,2418.09,3522.05,None,bill;monthly,-2462.21,1
+TRN-1206,2025-06-06,6,24,Pasha Bank,MainAccount,loan,Emergency,409.89,0.008,0.00,0.050,350.00,-2238.38,-2648.27,2008.20,3931.94,ManaTO,urgent;personal,-2747.17,1
+TRN-1207,2025-06-07,7,23,Pasha Bank,SavingsAccount,transfer_to_savings,EmergencyFund,33.04,0.008,0.26,0.050,350.00,-2648.27,-2681.57,2041.24,3931.94,None,saving;reserve,-2877.00,1
+TRN-1208,2025-06-07,7,23,Kapital Bank,CardAccount,withdraw,Food,215.99,0.010,2.16,0.000,350.00,-2681.57,-2899.72,2041.24,3931.94,None,grocery;daily,-3116.04,1
+TRN-1209,2025-06-09,9,21,ABB,MainAccount,loan,Electronics,166.43,0.012,0.00,0.065,350.00,-2899.72,-3066.15,1874.81,4098.37,ManaTO,installment;purchase,-3108.42,1
+TRN-1210,2025-06-11,11,19,Pasha Bank,MainAccount,loan,Emergency,324.60,0.008,0.00,0.050,350.00,-3066.15,-3390.75,1550.21,4422.97,ExpressKredit,urgent;personal,-3410.05,1
+TRN-1211,2025-06-11,11,19,Unibank,CardAccount,withdraw,Utilities,217.65,0.015,3.26,0.055,350.00,-3390.75,-3611.66,1550.21,4422.97,None,bill;monthly,-3680.68,1
+TRN-1212,2025-06-12,12,18,Kapital Bank,MainAccount,loan,Emergency,305.23,0.010,0.00,0.000,350.00,-3611.66,-3916.89,1244.98,4728.20,OneClick,urgent;personal,-4101.18,1
+TRN-1213,2025-06-13,13,17,Kapital Bank,MainAccount,withdraw,Entertainment,10.60,0.010,0.11,0.000,350.00,-3916.89,-3927.60,1244.98,4728.20,None,leisure;weekend,-3960.33,1
+TRN-1214,2025-06-13,13,17,Kapital Bank,MainAccount,deposit,Bonus,429.48,0.010,0.00,0.000,350.00,-3927.60,-3498.12,1244.98,4728.20,None,income;bonus,-3732.94,1
+TRN-1215,2025-06-13,13,17,Unibank,MainAccount,loan,Electronics,376.49,0.015,0.00,0.055,350.00,-3498.12,-3874.61,868.49,5104.69,OneClick,installment;purchase,-3980.12,1
+TRN-1216,2025-06-13,13,17,Unibank,MainAccount,loan,Utilities,144.37,0.015,0.00,0.055,350.00,-3874.61,-4018.98,724.12,5249.06,BankLoan,urgent;bill,-4141.44,1
+TRN-1217,2025-06-15,15,15,Unibank,MainAccount,deposit,Bonus,329.63,0.015,0.00,0.055,350.00,-4018.98,-3689.35,724.12,5249.06,None,income;bonus,-3907.41,1
+TRN-1218,2025-06-16,16,14,Kapital Bank,MainAccount,deposit,Salary,1554.52,0.010,0.00,0.000,350.00,-3689.35,-2134.83,724.12,5249.06,None,income;monthly,-2128.47,1
+TRN-1219,2025-06-16,16,14,ABB,MainAccount,deposit,Salary,954.74,0.012,0.00,0.065,350.00,-2134.83,-1180.09,724.12,5249.06,None,income;monthly,-1289.76,1
+TRN-1220,2025-06-16,16,14,Pasha Bank,MainAccount,loan,Utilities,271.59,0.008,0.00,0.050,350.00,-1180.09,-1451.68,452.53,5520.65,BankLoan,urgent;bill,-1670.84,1
+TRN-1221,2025-06-16,16,14,Unibank,MainAccount,loan,Emergency,122.99,0.015,0.00,0.055,350.00,-1451.68,-1574.67,329.54,5643.64,KreditEvi,urgent;personal,-1645.10,1
+TRN-1222,2025-06-16,16,14,ABB,MainAccount,loan,Electronics,258.80,0.012,0.00,0.065,350.00,-1574.67,-1833.47,70.74,5902.44,ExpressKredit,installment;purchase,-1956.32,1
+TRN-1223,2025-06-17,17,13,Unibank,MainAccount,withdraw,Healthcare,194.32,0.015,2.91,0.055,350.00,-1833.47,-2030.70,70.74,5902.44,None,medical;urgent,-2112.34,1
+TRN-1224,2025-06-18,18,12,Kapital Bank,MainAccount,loan,Emergency,244.83,0.010,0.00,0.000,350.00,-2030.70,-2275.53,0.00,6147.27,BankLoan,urgent;personal,-2389.87,1
+TRN-1225,2025-06-18,18,12,Unibank,CardAccount,loan,Electronics,332.79,0.015,0.00,0.055,350.00,-2275.53,-2608.32,0.00,6480.06,KreditEvi,installment;purchase,-2572.85,1
+TRN-1226,2025-06-20,20,10,Pasha Bank,MainAccount,loan,Utilities,132.63,0.008,0.00,0.050,350.00,-2608.32,-2740.95,0.00,6612.69,ManaTO,urgent;bill,-2744.91,1
+TRN-1227,2025-06-20,20,10,ABB,MainAccount,transfer_to_savings,EmergencyFund,60.20,0.012,0.72,0.065,350.00,-2740.95,-2801.87,60.20,6612.69,None,saving;reserve,-2895.95,1
+TRN-1228,2025-06-20,20,10,Pasha Bank,MainAccount,withdraw,Healthcare,20.80,0.008,0.17,0.050,350.00,-2801.87,-2822.84,60.20,6612.69,None,medical;urgent,-2950.18,1
+TRN-1229,2025-06-21,21,9,ABB,MainAccount,loan,Emergency,154.16,0.012,0.00,0.065,350.00,-2822.84,-2977.00,0.00,6766.85,BankLoan,urgent;personal,-3112.95,1
+TRN-1230,2025-06-21,21,9,Unibank,MainAccount,loan,Electronics,140.21,0.015,0.00,0.055,350.00,-2977.00,-3117.21,0.00,6907.06,KreditEvi,installment;purchase,-3158.70,1
+TRN-1231,2025-06-22,22,8,Pasha Bank,MainAccount,deposit,Salary,1448.10,0.008,0.00,0.050,350.00,-3117.21,-1669.11,0.00,6907.06,None,income;monthly,-1679.50,1
+TRN-1232,2025-06-23,23,7,ABB,CardAccount,loan,Electronics,345.94,0.012,0.00,0.065,350.00,-1669.11,-2015.05,0.00,7253.00,KreditEvi,installment;purchase,-1945.73,1
+TRN-1233,2025-06-24,24,6,ABB,MainAccount,loan,Emergency,298.21,0.012,0.00,0.065,350.00,-2015.05,-2313.26,0.00,7551.21,BankLoan,urgent;personal,-2465.47,1
+TRN-1234,2025-06-24,24,6,Unibank,MainAccount,loan,Emergency,231.67,0.015,0.00,0.055,350.00,-2313.26,-2544.93,0.00,7782.88,BankLoan,urgent;personal,-2623.89,1
+TRN-1235,2025-06-25,25,5,ABB,MainAccount,loan,Electronics,371.89,0.012,0.00,0.065,350.00,-2544.93,-2916.82,0.00,8154.77,ExpressKredit,installment;purchase,-2918.34,1
+TRN-1236,2025-06-25,25,5,Unibank,MainAccount,loan,Utilities,335.89,0.015,0.00,0.055,350.00,-2916.82,-3252.71,0.00,8490.66,KreditEvi,urgent;bill,-3295.57,1
+TRN-1237,2025-06-25,25,5,Pasha Bank,MainAccount,withdraw,Shopping,96.98,0.008,0.78,0.050,350.00,-3252.71,-3350.47,0.00,8490.66,None,retail;lifestyle,-3454.77,1
+TRN-1238,2025-06-25,25,5,Unibank,MainAccount,loan,Utilities,199.14,0.015,0.00,0.055,350.00,-3350.47,-3549.61,0.00,8689.80,ExpressKredit,urgent;bill,-3580.72,1
+TRN-1239,2025-06-27,27,3,ABB,MainAccount,loan,Rent,444.56,0.012,0.00,0.065,350.00,-3549.61,-3994.17,0.00,9134.36,ManaTO,housing;monthly,-4137.59,1
+TRN-1240,2025-06-28,28,2,ABB,MainAccount,transfer_to_savings,EmergencyFund,37.37,0.012,0.45,0.065,350.00,-3994.17,-4031.99,37.37,9134.36,None,saving;reserve,-4136.59,1
+TRN-1241,2025-06-28,28,2,Pasha Bank,MainAccount,withdraw,Utilities,37.13,0.008,0.30,0.050,350.00,-4031.99,-4069.42,37.37,9134.36,None,bill;monthly,-4062.62,1
+TRN-1242,2025-06-29,29,1,Kapital Bank,MainAccount,withdraw,Healthcare,179.30,0.010,1.79,0.000,350.00,-4069.42,-4250.51,37.37,9134.36,None,medical;urgent,-4359.55,1
+TRN-1243,2025-06-29,29,1,Unibank,MainAccount,loan,Rent,422.41,0.015,0.00,0.055,350.00,-4250.51,-4672.92,0.00,9556.77,KreditEvi,housing;monthly,-4645.97,1
+TRN-1244,2025-06-30,30,0,Pasha Bank,MainAccount,withdraw,Shopping,70.80,0.008,0.57,0.050,350.00,-4672.92,-4744.29,0.00,9556.77,None,retail;lifestyle,-4754.93,1
+TRN-1245,2025-07-02,2,29,ABB,MainAccount,deposit,Refund,297.93,0.012,0.00,0.065,350.00,-4744.29,-4446.36,0.00,9556.77,None,cashback;refund,-4564.52,1
+TRN-1246,2025-07-02,2,29,Unibank,MainAccount,deposit,Salary,1118.98,0.015,0.00,0.055,350.00,-4446.36,-3327.38,0.00,9556.77,None,income;monthly,-3534.88,1
+TRN-1247,2025-07-02,2,29,Unibank,MainAccount,deposit,Bonus,411.03,0.015,0.00,0.055,350.00,-3327.38,-2916.35,0.00,9556.77,None,income;bonus,-3223.03,1
+TRN-1248,2025-07-02,2,29,Kapital Bank,MainAccount,deposit,Salary,1377.54,0.010,0.00,0.000,350.00,-2916.35,-1538.81,0.00,9556.77,None,income;monthly,-1852.96,1
+TRN-1249,2025-07-02,2,29,ABB,MainAccount,deposit,Freelance,113.24,0.012,0.00,0.065,350.00,-1538.81,-1425.57,0.00,9556.77,None,income;side,-1752.53,1
+TRN-1250,2025-07-04,4,27,Kapital Bank,MainAccount,loan,Emergency,366.08,0.010,0.00,0.000,350.00,-1425.57,-1791.65,0.00,9922.85,ManaTO,urgent;personal,-2093.32,1
+TRN-1251,2025-07-05,5,26,Pasha Bank,CardAccount,withdraw,Entertainment,169.57,0.008,1.36,0.050,350.00,-1791.65,-1962.58,0.00,9922.85,None,leisure;weekend,-2182.38,1
+TRN-1252,2025-07-05,5,26,ABB,CardAccount,withdraw,Healthcare,76.39,0.012,0.92,0.065,350.00,-1962.58,-2039.89,0.00,9922.85,None,medical;urgent,-2262.15,1
+TRN-1253,2025-07-07,7,24,Pasha Bank,CardAccount,loan,Electronics,378.72,0.008,0.00,0.050,350.00,-2039.89,-2418.61,0.00,10301.57,ExpressKredit,installment;purchase,-2727.44,1
+TRN-1254,2025-07-07,7,24,Unibank,MainAccount,loan,Rent,113.16,0.015,0.00,0.055,350.00,-2418.61,-2531.77,0.00,10414.73,KreditEvi,housing;monthly,-2631.21,1
+TRN-1255,2025-07-08,8,23,Unibank,MainAccount,loan,Utilities,315.25,0.015,0.00,0.055,350.00,-2531.77,-2847.02,0.00,10729.98,ExpressKredit,urgent;bill,-3058.71,1
+TRN-1256,2025-07-09,9,22,Unibank,MainAccount,loan,Emergency,212.53,0.015,0.00,0.055,350.00,-2847.02,-3059.55,0.00,10942.51,BankLoan,urgent;personal,-3231.18,1
+TRN-1257,2025-07-10,10,21,Unibank,MainAccount,withdraw,Transport,216.30,0.015,3.24,0.055,350.00,-3059.55,-3279.09,0.00,10942.51,None,commute;daily,-3554.82,1
+TRN-1258,2025-07-10,10,21,Kapital Bank,MainAccount,loan,Rent,446.85,0.010,0.00,0.000,350.00,-3279.09,-3725.94,0.00,11389.36,ExpressKredit,housing;monthly,-3883.30,1
+TRN-1259,2025-07-10,10,21,Kapital Bank,MainAccount,loan,Electronics,235.60,0.010,0.00,0.000,350.00,-3725.94,-3961.54,0.00,11624.96,KreditEvi,installment;purchase,-4076.74,1
+TRN-1260,2025-07-11,11,20,Unibank,MainAccount,withdraw,Healthcare,80.28,0.015,1.20,0.055,350.00,-3961.54,-4043.02,0.00,11624.96,None,medical;urgent,-4244.00,1
+TRN-1261,2025-07-11,11,20,Pasha Bank,MainAccount,loan,Emergency,216.68,0.008,0.00,0.050,350.00,-4043.02,-4259.70,0.00,11841.64,ExpressKredit,urgent;personal,-4370.52,1
+TRN-1262,2025-07-12,12,19,ABB,MainAccount,loan,Rent,145.13,0.012,0.00,0.065,350.00,-4259.70,-4404.83,0.00,11986.77,ManaTO,housing;monthly,-4602.74,1
+TRN-1263,2025-07-12,12,19,Pasha Bank,MainAccount,deposit,Bonus,434.61,0.008,0.00,0.050,350.00,-4404.83,-3970.22,0.00,11986.77,None,income;bonus,-4070.79,1
+TRN-1264,2025-07-14,14,17,Unibank,CardAccount,withdraw,Shopping,116.78,0.015,1.75,0.055,350.00,-3970.22,-4088.75,0.00,11986.77,None,retail;lifestyle,-4348.33,1
+TRN-1265,2025-07-14,14,17,ABB,MainAccount,loan,Emergency,219.61,0.012,0.00,0.065,350.00,-4088.75,-4308.36,0.00,12206.38,BankLoan,urgent;personal,-4521.02,1
+TRN-1266,2025-07-15,15,16,Kapital Bank,MainAccount,deposit,Bonus,445.55,0.010,0.00,0.000,350.00,-4308.36,-3862.81,0.00,12206.38,None,income;bonus,-4091.50,1
+TRN-1267,2025-07-16,16,15,Unibank,MainAccount,withdraw,Entertainment,37.52,0.015,0.56,0.055,350.00,-3862.81,-3900.89,0.00,12206.38,None,leisure;weekend,-4046.68,1
+TRN-1268,2025-07-18,18,13,Kapital Bank,CardAccount,loan,Emergency,352.41,0.010,0.00,0.000,350.00,-3900.89,-4253.30,0.00,12558.79,ManaTO,urgent;personal,-4372.87,1
+TRN-1269,2025-07-20,20,11,Kapital Bank,MainAccount,deposit,Bonus,413.34,0.010,0.00,0.000,350.00,-4253.30,-3839.96,0.00,12558.79,None,income;bonus,-3841.83,1
+TRN-1270,2025-07-22,22,9,Kapital Bank,MainAccount,withdraw,Transport,212.78,0.010,2.13,0.000,350.00,-3839.96,-4054.87,0.00,12558.79,None,commute;daily,-4039.59,1
+TRN-1271,2025-07-23,23,8,Kapital Bank,MainAccount,loan,Rent,261.59,0.010,0.00,0.000,350.00,-4054.87,-4316.46,0.00,12820.38,KreditEvi,housing;monthly,-4294.37,1
+TRN-1272,2025-07-24,24,7,Pasha Bank,CardAccount,deposit,Freelance,288.39,0.008,0.00,0.050,350.00,-4316.46,-4028.07,0.00,12820.38,None,income;side,-4170.20,1
+TRN-1273,2025-07-24,24,7,ABB,MainAccount,loan,Rent,405.94,0.012,0.00,0.065,350.00,-4028.07,-4434.01,0.00,13226.32,ExpressKredit,housing;monthly,-4361.25,1
+TRN-1274,2025-07-24,24,7,Unibank,CardAccount,loan,Emergency,195.48,0.015,0.00,0.055,350.00,-4434.01,-4629.49,0.00,13421.80,ExpressKredit,urgent;personal,-4769.21,1
+TRN-1275,2025-07-25,25,6,Pasha Bank,MainAccount,loan,Emergency,385.85,0.008,0.00,0.050,350.00,-4629.49,-5015.34,0.00,13807.65,KreditEvi,urgent;personal,-4935.11,1
+TRN-1276,2025-07-25,25,6,Pasha Bank,CardAccount,loan,Electronics,182.52,0.008,0.00,0.050,350.00,-5015.34,-5197.86,0.00,13990.17,ManaTO,installment;purchase,-5267.63,1
+TRN-1277,2025-07-25,25,6,Unibank,CardAccount,loan,Utilities,393.71,0.015,0.00,0.055,350.00,-5197.86,-5591.57,0.00,14383.88,KreditEvi,urgent;bill,-5548.90,1
+TRN-1278,2025-07-25,25,6,Kapital Bank,MainAccount,loan,Rent,343.63,0.010,0.00,0.000,350.00,-5591.57,-5935.20,0.00,14727.51,OneClick,housing;monthly,-5901.31,1
+TRN-1279,2025-07-26,26,5,Pasha Bank,MainAccount,loan,Utilities,417.05,0.008,0.00,0.050,350.00,-5935.20,-6352.25,0.00,15144.56,ManaTO,urgent;bill,-6445.65,1
+TRN-1280,2025-07-27,27,4,Kapital Bank,MainAccount,withdraw,Healthcare,137.86,0.010,1.38,0.000,350.00,-6352.25,-6491.49,0.00,15144.56,None,medical;urgent,-6531.21,1
+TRN-1281,2025-07-29,29,2,ABB,MainAccount,loan,Utilities,116.71,0.012,0.00,0.065,350.00,-6491.49,-6608.20,0.00,15261.27,BankLoan,urgent;bill,-6572.68,1
+TRN-1282,2025-07-30,30,1,Pasha Bank,CardAccount,loan,Rent,308.86,0.008,0.00,0.050,350.00,-6608.20,-6917.06,0.00,15570.13,ManaTO,housing;monthly,-6874.93,1
+TRN-1283,2025-07-31,31,0,Kapital Bank,CardAccount,deposit,Bonus,300.23,0.010,0.00,0.000,350.00,-6917.06,-6616.83,0.00,15570.13,None,income;bonus,-6570.83,1
+TRN-1284,2025-08-01,1,30,Kapital Bank,MainAccount,loan,Utilities,283.22,0.010,0.00,0.000,350.00,-6616.83,-6900.05,0.00,15853.35,KreditEvi,urgent;bill,-7256.78,1
+TRN-1285,2025-08-01,1,30,Unibank,CardAccount,deposit,Refund,53.50,0.015,0.00,0.055,350.00,-6900.05,-6846.55,0.00,15853.35,None,cashback;refund,-7117.09,1
+TRN-1286,2025-08-02,2,29,ABB,MainAccount,deposit,Salary,1221.38,0.012,0.00,0.065,350.00,-6846.55,-5625.17,0.00,15853.35,None,income;monthly,-5973.43,1
+TRN-1287,2025-08-04,4,27,Kapital Bank,MainAccount,transfer_to_savings,EmergencyFund,28.00,0.010,0.28,0.000,350.00,-5625.17,-5653.45,28.00,15853.35,None,saving;reserve,-5907.83,1
+TRN-1288,2025-08-04,4,27,ABB,MainAccount,withdraw,Utilities,184.38,0.012,2.21,0.065,350.00,-5653.45,-5840.04,28.00,15853.35,None,bill;monthly,-6004.68,1
+TRN-1289,2025-08-04,4,27,Pasha Bank,CardAccount,withdraw,Utilities,23.25,0.008,0.19,0.050,350.00,-5840.04,-5863.48,28.00,15853.35,None,bill;monthly,-6003.41,1
+TRN-1290,2025-08-06,6,25,Pasha Bank,MainAccount,loan,Emergency,115.33,0.008,0.00,0.050,350.00,-5863.48,-5978.81,0.00,15968.68,OneClick,urgent;personal,-6072.15,1
+TRN-1291,2025-08-07,7,24,ABB,CardAccount,deposit,Refund,346.63,0.012,0.00,0.065,350.00,-5978.81,-5632.18,0.00,15968.68,None,cashback;refund,-5809.56,1
+TRN-1292,2025-08-07,7,24,ABB,MainAccount,loan,Emergency,200.14,0.012,0.00,0.065,350.00,-5632.18,-5832.32,0.00,16168.82,ManaTO,urgent;personal,-5922.55,1
+TRN-1293,2025-08-08,8,23,ABB,MainAccount,loan,Electronics,252.93,0.012,0.00,0.065,350.00,-5832.32,-6085.25,0.00,16421.75,BankLoan,installment;purchase,-6200.06,1
+TRN-1294,2025-08-08,8,23,Pasha Bank,MainAccount,loan,Emergency,273.67,0.008,0.00,0.050,350.00,-6085.25,-6358.92,0.00,16695.42,BankLoan,urgent;personal,-6575.24,1
+TRN-1295,2025-08-09,9,22,ABB,MainAccount,withdraw,Healthcare,99.14,0.012,1.19,0.065,350.00,-6358.92,-6459.25,0.00,16695.42,None,medical;urgent,-6649.99,1
+TRN-1296,2025-08-10,10,21,Kapital Bank,MainAccount,withdraw,Transport,31.55,0.010,0.32,0.000,350.00,-6459.25,-6491.12,0.00,16695.42,None,commute;daily,-6701.08,1
+TRN-1297,2025-08-10,10,21,ABB,CardAccount,loan,Rent,158.33,0.012,0.00,0.065,350.00,-6491.12,-6649.45,0.00,16853.75,BankLoan,housing;monthly,-6853.03,1
+TRN-1298,2025-08-11,11,20,Unibank,MainAccount,withdraw,Transport,139.12,0.015,2.09,0.055,350.00,-6649.45,-6790.66,0.00,16853.75,None,commute;daily,-6963.23,1
+TRN-1299,2025-08-13,13,18,Unibank,MainAccount,loan,Rent,227.16,0.015,0.00,0.055,350.00,-6790.66,-7017.82,0.00,17080.91,OneClick,housing;monthly,-7033.57,1
+TRN-1300,2025-08-14,14,17,Kapital Bank,MainAccount,withdraw,Healthcare,174.08,0.010,1.74,0.000,350.00,-7017.82,-7193.64,0.00,17080.91,None,medical;urgent,-7448.74,1
+TRN-1301,2025-08-14,14,17,Unibank,CardAccount,loan,Electronics,226.75,0.015,0.00,0.055,350.00,-7193.64,-7420.39,0.00,17307.66,ExpressKredit,installment;purchase,-7676.15,1
+TRN-1302,2025-08-16,16,15,Kapital Bank,MainAccount,withdraw,Transport,88.12,0.010,0.88,0.000,350.00,-7420.39,-7509.39,0.00,17307.66,None,commute;daily,-7550.86,1
+TRN-1303,2025-08-18,18,13,Kapital Bank,MainAccount,withdraw,Shopping,76.02,0.010,0.76,0.000,350.00,-7509.39,-7586.17,0.00,17307.66,None,retail;lifestyle,-7741.42,1
+TRN-1304,2025-08-19,19,12,Unibank,MainAccount,loan,Emergency,274.67,0.015,0.00,0.055,350.00,-7586.17,-7860.84,0.00,17582.33,BankLoan,urgent;personal,-7836.18,1
+TRN-1305,2025-08-19,19,12,Unibank,MainAccount,loan,Electronics,346.41,0.015,0.00,0.055,350.00,-7860.84,-8207.25,0.00,17928.74,OneClick,installment;purchase,-8160.23,1
+TRN-1306,2025-08-21,21,10,ABB,MainAccount,loan,Rent,170.06,0.012,0.00,0.065,350.00,-8207.25,-8377.31,0.00,18098.80,OneClick,housing;monthly,-8352.05,1
+TRN-1307,2025-08-21,21,10,Pasha Bank,CardAccount,loan,Rent,449.04,0.008,0.00,0.050,350.00,-8377.31,-8826.35,0.00,18547.84,KreditEvi,housing;monthly,-8851.03,1
+TRN-1308,2025-08-22,22,9,Unibank,CardAccount,deposit,Bonus,461.97,0.015,0.00,0.055,350.00,-8826.35,-8364.38,0.00,18547.84,None,income;bonus,-8331.01,1
+TRN-1309,2025-08-24,24,7,Kapital Bank,MainAccount,withdraw,Entertainment,57.09,0.010,0.57,0.000,350.00,-8364.38,-8422.04,0.00,18547.84,None,leisure;weekend,-8335.55,1
+TRN-1310,2025-08-24,24,7,Kapital Bank,MainAccount,loan,Rent,109.20,0.010,0.00,0.000,350.00,-8422.04,-8531.24,0.00,18657.04,ExpressKredit,housing;monthly,-8556.23,1
+TRN-1311,2025-08-24,24,7,Pasha Bank,MainAccount,transfer_to_savings,Savings,23.94,0.008,0.19,0.050,350.00,-8531.24,-8555.37,23.94,18657.04,None,saving;transfer,-8627.37,1
+TRN-1312,2025-08-24,24,7,Pasha Bank,MainAccount,withdraw,Shopping,182.90,0.008,1.46,0.050,350.00,-8555.37,-8739.73,23.94,18657.04,None,retail;lifestyle,-8899.32,1
+TRN-1313,2025-08-26,26,5,ABB,MainAccount,withdraw,Shopping,107.82,0.012,1.29,0.065,350.00,-8739.73,-8848.84,23.94,18657.04,None,retail;lifestyle,-8871.65,1
+TRN-1314,2025-08-27,27,4,Kapital Bank,MainAccount,withdraw,Entertainment,144.36,0.010,1.44,0.000,350.00,-8848.84,-8994.64,23.94,18657.04,None,leisure;weekend,-9099.51,1
+TRN-1315,2025-08-28,28,3,Kapital Bank,MainAccount,loan,Utilities,390.99,0.010,0.00,0.000,350.00,-8994.64,-9385.63,0.00,19048.03,ExpressKredit,urgent;bill,-9489.82,1
+TRN-1316,2025-08-28,28,3,Kapital Bank,MainAccount,loan,Emergency,221.11,0.010,0.00,0.000,350.00,-9385.63,-9606.74,0.00,19269.14,ExpressKredit,urgent;personal,-9510.61,1
+TRN-1317,2025-08-28,28,3,Unibank,CardAccount,loan,Electronics,143.81,0.015,0.00,0.055,350.00,-9606.74,-9750.55,0.00,19412.95,KreditEvi,installment;purchase,-9730.15,1
+TRN-1318,2025-08-28,28,3,Unibank,MainAccount,withdraw,Utilities,134.28,0.015,2.01,0.055,350.00,-9750.55,-9886.84,0.00,19412.95,None,bill;monthly,-9875.57,1
+TRN-1319,2025-08-28,28,3,Kapital Bank,MainAccount,withdraw,Healthcare,199.42,0.010,1.99,0.000,350.00,-9886.84,-10088.25,0.00,19412.95,None,medical;urgent,-10142.59,1
+TRN-1320,2025-08-30,30,1,Unibank,MainAccount,deposit,Salary,973.10,0.015,0.00,0.055,350.00,-10088.25,-9115.15,0.00,19412.95,None,income;monthly,-8987.54,1
+TRN-1321,2025-08-30,30,1,ABB,MainAccount,loan,Rent,316.34,0.012,0.00,0.065,350.00,-9115.15,-9431.49,0.00,19729.29,ManaTO,housing;monthly,-9425.52,1
+TRN-1322,2025-08-31,31,0,ABB,MainAccount,deposit,Bonus,319.03,0.012,0.00,0.065,350.00,-9431.49,-9112.46,0.00,19729.29,None,income;bonus,-9015.19,1
+TRN-1323,2025-08-31,31,0,Pasha Bank,CardAccount,loan,Utilities,341.01,0.008,0.00,0.050,350.00,-9112.46,-9453.47,0.00,20070.30,OneClick,urgent;bill,-9454.78,1
+TRN-1324,2025-08-31,31,0,Pasha Bank,MainAccount,withdraw,Transport,137.40,0.008,1.10,0.050,350.00,-9453.47,-9591.97,0.00,20070.30,None,commute;daily,-9627.57,1
+TRN-1325,2025-09-01,1,29,ABB,MainAccount,withdraw,Shopping,37.46,0.012,0.45,0.065,350.00,-9591.97,-9629.88,0.00,20070.30,None,retail;lifestyle,-9896.33,1
+TRN-1326,2025-09-02,2,28,Unibank,MainAccount,deposit,Refund,77.98,0.015,0.00,0.055,350.00,-9629.88,-9551.90,0.00,20070.30,None,cashback;refund,-9788.51,1
+TRN-1327,2025-09-03,3,27,Kapital Bank,MainAccount,loan,Electronics,430.88,0.010,0.00,0.000,350.00,-9551.90,-9982.78,0.00,20501.18,ExpressKredit,installment;purchase,-10219.38,1
+TRN-1328,2025-09-03,3,27,Kapital Bank,MainAccount,withdraw,Entertainment,161.44,0.010,1.61,0.000,350.00,-9982.78,-10145.83,0.00,20501.18,None,leisure;weekend,-10444.07,1
+TRN-1329,2025-09-03,3,27,Kapital Bank,CardAccount,transfer_to_savings,EmergencyFund,72.74,0.010,0.73,0.000,350.00,-10145.83,-10219.30,72.74,20501.18,None,saving;reserve,-10434.51,1
+TRN-1330,2025-09-03,3,27,Unibank,MainAccount,withdraw,Entertainment,106.02,0.015,1.59,0.055,350.00,-10219.30,-10326.91,72.74,20501.18,None,leisure;weekend,-10611.41,1
+TRN-1331,2025-09-03,3,27,ABB,MainAccount,loan,Electronics,273.21,0.012,0.00,0.065,350.00,-10326.91,-10600.12,0.00,20774.39,BankLoan,installment;purchase,-10872.47,1
+TRN-1332,2025-09-03,3,27,Unibank,MainAccount,withdraw,Shopping,38.13,0.015,0.57,0.055,350.00,-10600.12,-10638.82,0.00,20774.39,None,retail;lifestyle,-10916.91,1
+TRN-1333,2025-09-03,3,27,ABB,MainAccount,withdraw,Transport,19.50,0.012,0.23,0.065,350.00,-10638.82,-10658.55,0.00,20774.39,None,commute;daily,-10994.24,1
+TRN-1334,2025-09-04,4,26,Kapital Bank,MainAccount,loan,Electronics,125.74,0.010,0.00,0.000,350.00,-10658.55,-10784.29,0.00,20900.13,ExpressKredit,installment;purchase,-11003.69,1
+TRN-1335,2025-09-04,4,26,ABB,MainAccount,transfer_to_savings,Savings,27.72,0.012,0.33,0.065,350.00,-10784.29,-10812.34,27.72,20900.13,None,saving;transfer,-11127.24,1
+TRN-1336,2025-09-05,5,25,ABB,MainAccount,withdraw,Transport,127.14,0.012,1.53,0.065,350.00,-10812.34,-10941.01,27.72,20900.13,None,commute;daily,-11174.80,1
+TRN-1337,2025-09-05,5,25,Kapital Bank,MainAccount,loan,Rent,275.03,0.010,0.00,0.000,350.00,-10941.01,-11216.04,0.00,21175.16,ManaTO,housing;monthly,-11538.03,1
+TRN-1338,2025-09-07,7,23,ABB,MainAccount,transfer_to_savings,Savings,56.38,0.012,0.68,0.065,350.00,-11216.04,-11273.10,56.38,21175.16,None,saving;transfer,-11449.41,1
+TRN-1339,2025-09-08,8,22,ABB,MainAccount,withdraw,Transport,44.13,0.012,0.53,0.065,350.00,-11273.10,-11317.76,56.38,21175.16,None,commute;daily,-11357.29,1
+TRN-1340,2025-09-10,10,20,ABB,MainAccount,deposit,Refund,259.71,0.012,0.00,0.065,350.00,-11317.76,-11058.05,56.38,21175.16,None,cashback;refund,-11267.11,1
+TRN-1341,2025-09-10,10,20,Unibank,MainAccount,loan,Utilities,442.96,0.015,0.00,0.055,350.00,-11058.05,-11501.01,0.00,21618.12,ExpressKredit,urgent;bill,-11707.94,1
+TRN-1342,2025-09-10,10,20,Unibank,MainAccount,withdraw,Transport,213.08,0.015,3.20,0.055,350.00,-11501.01,-11717.29,0.00,21618.12,None,commute;daily,-11795.91,1
+TRN-1343,2025-09-12,12,18,Kapital Bank,MainAccount,transfer_to_savings,Savings,51.45,0.010,0.51,0.000,350.00,-11717.29,-11769.25,51.45,21618.12,None,saving;transfer,-11847.53,1
+TRN-1344,2025-09-12,12,18,Pasha Bank,MainAccount,loan,Emergency,111.05,0.008,0.00,0.050,350.00,-11769.25,-11880.30,0.00,21729.17,ManaTO,urgent;personal,-12101.79,1
+TRN-1345,2025-09-13,13,17,Pasha Bank,MainAccount,loan,Emergency,244.54,0.008,0.00,0.050,350.00,-11880.30,-12124.84,0.00,21973.71,OneClick,urgent;personal,-12278.54,1
+TRN-1346,2025-09-14,14,16,Pasha Bank,MainAccount,withdraw,Healthcare,162.75,0.008,1.30,0.050,350.00,-12124.84,-12288.89,0.00,21973.71,None,medical;urgent,-12354.33,1
+TRN-1347,2025-09-14,14,16,Kapital Bank,CardAccount,withdraw,Healthcare,110.46,0.010,1.10,0.000,350.00,-12288.89,-12400.45,0.00,21973.71,None,medical;urgent,-12554.71,1
+TRN-1348,2025-09-15,15,15,Kapital Bank,MainAccount,deposit,Bonus,341.20,0.010,0.00,0.000,350.00,-12400.45,-12059.25,0.00,21973.71,None,income;bonus,-12124.27,1
+TRN-1349,2025-09-17,17,13,ABB,CardAccount,withdraw,Utilities,211.04,0.012,2.53,0.065,350.00,-12059.25,-12272.82,0.00,21973.71,None,bill;monthly,-12427.99,1
+TRN-1350,2025-09-18,18,12,ABB,MainAccount,loan,Electronics,369.91,0.012,0.00,0.065,350.00,-12272.82,-12642.73,0.00,22343.62,OneClick,installment;purchase,-12678.37,1
+TRN-1351,2025-09-18,18,12,Pasha Bank,MainAccount,loan,Electronics,296.17,0.008,0.00,0.050,350.00,-12642.73,-12938.90,0.00,22639.79,KreditEvi,installment;purchase,-13083.20,1
+TRN-1352,2025-09-19,19,11,Pasha Bank,MainAccount,withdraw,Shopping,181.86,0.008,1.45,0.050,350.00,-12938.90,-13122.21,0.00,22639.79,None,retail;lifestyle,-13077.97,1
+TRN-1353,2025-09-19,19,11,Kapital Bank,CardAccount,loan,Electronics,434.36,0.010,0.00,0.000,350.00,-13122.21,-13556.57,0.00,23074.15,ManaTO,installment;purchase,-13676.55,1
+TRN-1354,2025-09-21,21,9,Pasha Bank,MainAccount,withdraw,Healthcare,110.61,0.008,0.88,0.050,350.00,-13556.57,-13668.06,0.00,23074.15,None,medical;urgent,-13810.00,1
+TRN-1355,2025-09-21,21,9,ABB,CardAccount,deposit,Bonus,198.05,0.012,0.00,0.065,350.00,-13668.06,-13470.01,0.00,23074.15,None,income;bonus,-13500.28,1
+TRN-1356,2025-09-21,21,9,Kapital Bank,MainAccount,loan,Emergency,323.28,0.010,0.00,0.000,350.00,-13470.01,-13793.29,0.00,23397.43,ManaTO,urgent;personal,-13962.74,1
+TRN-1357,2025-09-21,21,9,ABB,MainAccount,withdraw,Food,153.05,0.012,1.84,0.065,350.00,-13793.29,-13948.18,0.00,23397.43,None,grocery;daily,-14107.56,1
+TRN-1358,2025-09-22,22,8,Kapital Bank,MainAccount,loan,Rent,267.11,0.010,0.00,0.000,350.00,-13948.18,-14215.29,0.00,23664.54,OneClick,housing;monthly,-14199.19,1
+TRN-1359,2025-09-22,22,8,ABB,MainAccount,loan,Utilities,417.78,0.012,0.00,0.065,350.00,-14215.29,-14633.07,0.00,24082.32,ManaTO,urgent;bill,-14644.95,1
+TRN-1360,2025-09-24,24,6,Kapital Bank,MainAccount,transfer_to_savings,Savings,74.79,0.010,0.75,0.000,350.00,-14633.07,-14708.61,74.79,24082.32,None,saving;transfer,-14832.34,1
+TRN-1361,2025-09-25,25,5,Kapital Bank,MainAccount,withdraw,Food,219.41,0.010,2.19,0.000,350.00,-14708.61,-14930.21,74.79,24082.32,None,grocery;daily,-14985.52,1
+TRN-1362,2025-09-27,27,3,Pasha Bank,MainAccount,loan,Electronics,406.86,0.008,0.00,0.050,350.00,-14930.21,-15337.07,0.00,24489.18,ManaTO,installment;purchase,-15402.00,1
+TRN-1363,2025-09-27,27,3,Unibank,MainAccount,withdraw,Transport,69.76,0.015,1.05,0.055,350.00,-15337.07,-15407.88,0.00,24489.18,None,commute;daily,-15286.32,1
+TRN-1364,2025-09-27,27,3,Pasha Bank,SavingsAccount,transfer_to_savings,EmergencyFund,36.37,0.008,0.29,0.050,350.00,-15407.88,-15444.54,36.37,24489.18,None,saving;reserve,-15371.66,1
+TRN-1365,2025-09-27,27,3,ABB,MainAccount,loan,Rent,326.90,0.012,0.00,0.065,350.00,-15444.54,-15771.44,0.00,24816.08,OneClick,housing;monthly,-15913.14,1
+TRN-1366,2025-09-27,27,3,ABB,MainAccount,withdraw,Entertainment,151.62,0.012,1.82,0.065,350.00,-15771.44,-15924.88,0.00,24816.08,None,leisure;weekend,-16018.23,1
+TRN-1367,2025-09-27,27,3,Pasha Bank,MainAccount,withdraw,Entertainment,78.86,0.008,0.63,0.050,350.00,-15924.88,-16004.37,0.00,24816.08,None,leisure;weekend,-16041.65,1
+TRN-1368,2025-09-28,28,2,Unibank,MainAccount,loan,Emergency,267.11,0.015,0.00,0.055,350.00,-16004.37,-16271.48,0.00,25083.19,OneClick,urgent;personal,-16406.64,1
+TRN-1369,2025-09-29,29,1,Pasha Bank,CardAccount,loan,Electronics,433.91,0.008,0.00,0.050,350.00,-16271.48,-16705.39,0.00,25517.10,KreditEvi,installment;purchase,-16676.63,1
+TRN-1370,2025-09-30,30,0,Unibank,MainAccount,loan,Electronics,342.47,0.015,0.00,0.055,350.00,-16705.39,-17047.86,0.00,25859.57,ManaTO,installment;purchase,-16987.56,1
+TRN-1371,2025-09-30,30,0,Pasha Bank,MainAccount,loan,Rent,340.13,0.008,0.00,0.050,350.00,-17047.86,-17387.99,0.00,26199.70,KreditEvi,housing;monthly,-17321.61,1
+TRN-1372,2025-10-01,1,30,ABB,MainAccount,deposit,Freelance,107.93,0.012,0.00,0.065,350.00,-17387.99,-17280.06,0.00,26199.70,None,income;side,-17619.00,1
+TRN-1373,2025-10-02,2,29,Kapital Bank,MainAccount,deposit,Bonus,295.55,0.010,0.00,0.000,350.00,-17280.06,-16984.51,0.00,26199.70,None,income;bonus,-17202.72,1
+TRN-1374,2025-10-02,2,29,Pasha Bank,MainAccount,transfer_to_savings,Savings,60.82,0.008,0.49,0.050,350.00,-16984.51,-17045.82,60.82,26199.70,None,saving;transfer,-17251.45,1
+TRN-1375,2025-10-02,2,29,Unibank,MainAccount,deposit,Bonus,177.34,0.015,0.00,0.055,350.00,-17045.82,-16868.48,60.82,26199.70,None,income;bonus,-17082.65,1
+TRN-1376,2025-10-03,3,28,Unibank,MainAccount,withdraw,Entertainment,52.45,0.015,0.79,0.055,350.00,-16868.48,-16921.72,60.82,26199.70,None,leisure;weekend,-17134.82,1
+TRN-1377,2025-10-03,3,28,Kapital Bank,CardAccount,loan,Rent,140.68,0.010,0.00,0.000,350.00,-16921.72,-17062.40,0.00,26340.38,OneClick,housing;monthly,-17226.83,1
+TRN-1378,2025-10-04,4,27,Pasha Bank,MainAccount,loan,Rent,383.04,0.008,0.00,0.050,350.00,-17062.40,-17445.44,0.00,26723.42,BankLoan,housing;monthly,-17759.32,1
+TRN-1379,2025-10-04,4,27,Pasha Bank,MainAccount,withdraw,Food,127.35,0.008,1.02,0.050,350.00,-17445.44,-17573.81,0.00,26723.42,None,grocery;daily,-17741.66,1
+TRN-1380,2025-10-04,4,27,ABB,MainAccount,loan,Rent,189.06,0.012,0.00,0.065,350.00,-17573.81,-17762.87,0.00,26912.48,ManaTO,housing;monthly,-17911.00,1
+TRN-1381,2025-10-06,6,25,Unibank,MainAccount,loan,Electronics,345.13,0.015,0.00,0.055,350.00,-17762.87,-18108.00,0.00,27257.61,ExpressKredit,installment;purchase,-18172.09,1
+TRN-1382,2025-10-06,6,25,Unibank,CardAccount,withdraw,Shopping,16.66,0.015,0.25,0.055,350.00,-18108.00,-18124.91,0.00,27257.61,None,retail;lifestyle,-18347.02,1
+TRN-1383,2025-10-07,7,24,Kapital Bank,MainAccount,transfer_to_savings,EmergencyFund,42.47,0.010,0.42,0.000,350.00,-18124.91,-18167.80,42.47,27257.61,None,saving;reserve,-18251.14,1
+TRN-1384,2025-10-08,8,23,Pasha Bank,MainAccount,transfer_to_savings,EmergencyFund,24.81,0.008,0.20,0.050,350.00,-18167.80,-18192.81,67.28,27257.61,None,saving;reserve,-18247.99,1
+TRN-1385,2025-10-09,9,22,Kapital Bank,CardAccount,withdraw,Transport,34.91,0.010,0.35,0.000,350.00,-18192.81,-18228.07,67.28,27257.61,None,commute;daily,-18267.00,1
+TRN-1386,2025-10-11,11,20,Pasha Bank,MainAccount,deposit,Freelance,298.79,0.008,0.00,0.050,350.00,-18228.07,-17929.28,67.28,27257.61,None,income;side,-18015.11,1
+TRN-1387,2025-10-13,13,18,ABB,MainAccount,withdraw,Healthcare,124.33,0.012,1.49,0.065,350.00,-17929.28,-18055.10,67.28,27257.61,None,medical;urgent,-18184.48,1
+TRN-1388,2025-10-15,15,16,Kapital Bank,MainAccount,deposit,Bonus,204.29,0.010,0.00,0.000,350.00,-18055.10,-17850.81,67.28,27257.61,None,income;bonus,-18055.92,1
+TRN-1389,2025-10-16,16,15,Unibank,MainAccount,loan,Rent,315.22,0.015,0.00,0.055,350.00,-17850.81,-18166.03,0.00,27572.83,ManaTO,housing;monthly,-18348.55,1
+TRN-1390,2025-10-18,18,13,Unibank,CardAccount,loan,Utilities,256.25,0.015,0.00,0.055,350.00,-18166.03,-18422.28,0.00,27829.08,ManaTO,urgent;bill,-18586.70,1
+TRN-1391,2025-10-20,20,11,Unibank,MainAccount,loan,Emergency,288.92,0.015,0.00,0.055,350.00,-18422.28,-18711.20,0.00,28118.00,ManaTO,urgent;personal,-18886.86,1
+TRN-1392,2025-10-22,22,9,ABB,CardAccount,loan,Electronics,302.12,0.012,0.00,0.065,350.00,-18711.20,-19013.32,0.00,28420.12,KreditEvi,installment;purchase,-19145.86,1
+TRN-1393,2025-10-22,22,9,Kapital Bank,MainAccount,transfer_to_savings,EmergencyFund,38.03,0.010,0.38,0.000,350.00,-19013.32,-19051.73,38.03,28420.12,None,saving;reserve,-19231.77,1
+TRN-1394,2025-10-23,23,8,Kapital Bank,MainAccount,withdraw,Shopping,126.73,0.010,1.27,0.000,350.00,-19051.73,-19179.73,38.03,28420.12,None,retail;lifestyle,-19355.07,1
+TRN-1395,2025-10-23,23,8,ABB,MainAccount,withdraw,Healthcare,90.04,0.012,1.08,0.065,350.00,-19179.73,-19270.85,38.03,28420.12,None,medical;urgent,-19317.24,1
+TRN-1396,2025-10-24,24,7,Pasha Bank,MainAccount,loan,Electronics,231.76,0.008,0.00,0.050,350.00,-19270.85,-19502.61,0.00,28651.88,ExpressKredit,installment;purchase,-19554.26,1
+TRN-1397,2025-10-24,24,7,Kapital Bank,MainAccount,loan,Emergency,382.02,0.010,0.00,0.000,350.00,-19502.61,-19884.63,0.00,29033.90,ManaTO,urgent;personal,-19912.29,1
+TRN-1398,2025-10-25,25,6,Pasha Bank,MainAccount,withdraw,Utilities,91.57,0.008,0.73,0.050,350.00,-19884.63,-19976.93,0.00,29033.90,None,bill;monthly,-20079.08,1
+TRN-1399,2025-10-27,27,4,ABB,MainAccount,withdraw,Shopping,187.90,0.012,2.25,0.065,350.00,-19976.93,-20167.08,0.00,29033.90,None,retail;lifestyle,-20296.11,1
+TRN-1400,2025-10-27,27,4,Kapital Bank,CardAccount,loan,Rent,335.79,0.010,0.00,0.000,350.00,-20167.08,-20502.87,0.00,29369.69,ExpressKredit,housing;monthly,-20646.19,1
+TRN-1401,2025-10-27,27,4,Unibank,CardAccount,loan,Emergency,267.79,0.015,0.00,0.055,350.00,-20502.87,-20770.66,0.00,29637.48,KreditEvi,urgent;personal,-20842.80,1
+TRN-1402,2025-10-28,28,3,Unibank,CardAccount,loan,Emergency,436.73,0.015,0.00,0.055,350.00,-20770.66,-21207.39,0.00,30074.21,ManaTO,urgent;personal,-21151.23,1
+TRN-1403,2025-10-29,29,2,Pasha Bank,MainAccount,loan,Emergency,238.82,0.008,0.00,0.050,350.00,-21207.39,-21446.21,0.00,30313.03,OneClick,urgent;personal,-21434.15,1
+TRN-1404,2025-10-30,30,1,ABB,MainAccount,loan,Electronics,207.95,0.012,0.00,0.065,350.00,-21446.21,-21654.16,0.00,30520.98,KreditEvi,installment;purchase,-21644.20,1
+TRN-1405,2025-10-31,31,0,Pasha Bank,CardAccount,withdraw,Healthcare,108.59,0.008,0.87,0.050,350.00,-21654.16,-21763.62,0.00,30520.98,None,medical;urgent,-21656.89,1
+TRN-1406,2025-11-02,2,28,Kapital Bank,CardAccount,deposit,Refund,54.17,0.010,0.00,0.000,350.00,-21763.62,-21709.45,0.00,30520.98,None,cashback;refund,-21834.15,1
+TRN-1407,2025-11-02,2,28,Kapital Bank,MainAccount,deposit,Refund,131.51,0.010,0.00,0.000,350.00,-21709.45,-21577.94,0.00,30520.98,None,cashback;refund,-21882.97,1
+TRN-1408,2025-11-03,3,27,Kapital Bank,MainAccount,loan,Emergency,274.76,0.010,0.00,0.000,350.00,-21577.94,-21852.70,0.00,30795.74,KreditEvi,urgent;personal,-22132.72,1
+TRN-1409,2025-11-03,3,27,Pasha Bank,MainAccount,withdraw,Healthcare,165.31,0.008,1.32,0.050,350.00,-21852.70,-22019.33,0.00,30795.74,None,medical;urgent,-22244.41,1
+TRN-1410,2025-11-03,3,27,ABB,MainAccount,loan,Rent,164.42,0.012,0.00,0.065,350.00,-22019.33,-22183.75,0.00,30960.16,ExpressKredit,housing;monthly,-22265.86,1
+TRN-1411,2025-11-03,3,27,Unibank,CardAccount,deposit,Salary,1750.67,0.015,0.00,0.055,350.00,-22183.75,-20433.08,0.00,30960.16,None,income;monthly,-20602.16,1
+TRN-1412,2025-11-03,3,27,Unibank,MainAccount,loan,Emergency,123.79,0.015,0.00,0.055,350.00,-20433.08,-20556.87,0.00,31083.95,OneClick,urgent;personal,-20903.90,1
+TRN-1413,2025-11-04,4,26,Pasha Bank,MainAccount,loan,Rent,330.75,0.008,0.00,0.050,350.00,-20556.87,-20887.62,0.00,31414.70,ManaTO,housing;monthly,-21226.83,1
+TRN-1414,2025-11-06,6,24,Pasha Bank,CardAccount,loan,Electronics,287.51,0.008,0.00,0.050,350.00,-20887.62,-21175.13,0.00,31702.21,KreditEvi,installment;purchase,-21494.50,1
+TRN-1415,2025-11-06,6,24,Pasha Bank,CardAccount,withdraw,Utilities,32.47,0.008,0.26,0.050,350.00,-21175.13,-21207.86,0.00,31702.21,None,bill;monthly,-21505.86,1
+TRN-1416,2025-11-08,8,22,Kapital Bank,MainAccount,loan,Electronics,385.33,0.010,0.00,0.000,350.00,-21207.86,-21593.19,0.00,32087.54,KreditEvi,installment;purchase,-21685.56,1
+TRN-1417,2025-11-09,9,21,Unibank,MainAccount,loan,Rent,260.65,0.015,0.00,0.055,350.00,-21593.19,-21853.84,0.00,32348.19,OneClick,housing;monthly,-21884.98,1
+TRN-1418,2025-11-11,11,19,Kapital Bank,MainAccount,loan,Utilities,328.81,0.010,0.00,0.000,350.00,-21853.84,-22182.65,0.00,32677.00,ManaTO,urgent;bill,-22438.90,1
+TRN-1419,2025-11-13,13,17,Pasha Bank,MainAccount,loan,Rent,119.64,0.008,0.00,0.050,350.00,-22182.65,-22302.29,0.00,32796.64,ManaTO,housing;monthly,-22377.02,1
+TRN-1420,2025-11-14,14,16,Unibank,MainAccount,withdraw,Shopping,145.43,0.015,2.18,0.055,350.00,-22302.29,-22449.90,0.00,32796.64,None,retail;lifestyle,-22616.46,1
+TRN-1421,2025-11-14,14,16,Unibank,MainAccount,withdraw,Food,58.25,0.015,0.87,0.055,350.00,-22449.90,-22509.02,0.00,32796.64,None,grocery;daily,-22521.68,1
+TRN-1422,2025-11-15,15,15,Pasha Bank,MainAccount,deposit,Salary,1515.99,0.008,0.00,0.050,350.00,-22509.02,-20993.03,0.00,32796.64,None,income;monthly,-21164.83,1
+TRN-1423,2025-11-15,15,15,Unibank,CardAccount,deposit,Bonus,155.48,0.015,0.00,0.055,350.00,-20993.03,-20837.55,0.00,32796.64,None,income;bonus,-21029.12,1
+TRN-1424,2025-11-17,17,13,Kapital Bank,CardAccount,loan,Rent,425.11,0.010,0.00,0.000,350.00,-20837.55,-21262.66,0.00,33221.75,KreditEvi,housing;monthly,-21449.30,1
+TRN-1425,2025-11-17,17,13,Kapital Bank,CardAccount,withdraw,Shopping,152.18,0.010,1.52,0.000,350.00,-21262.66,-21416.36,0.00,33221.75,None,retail;lifestyle,-21500.91,1
+TRN-1426,2025-11-18,18,12,Pasha Bank,CardAccount,deposit,Freelance,285.05,0.008,0.00,0.050,350.00,-21416.36,-21131.31,0.00,33221.75,None,income;side,-21167.20,1
+TRN-1427,2025-11-18,18,12,Unibank,MainAccount,withdraw,Transport,21.28,0.015,0.32,0.055,350.00,-21131.31,-21152.91,0.00,33221.75,None,commute;daily,-21256.90,1
+TRN-1428,2025-11-19,19,11,Unibank,MainAccount,loan,Rent,439.12,0.015,0.00,0.055,350.00,-21152.91,-21592.03,0.00,33660.87,KreditEvi,housing;monthly,-21797.53,1
+TRN-1429,2025-11-19,19,11,ABB,MainAccount,transfer_to_savings,Savings,41.35,0.012,0.50,0.065,350.00,-21592.03,-21633.88,41.35,33660.87,None,saving;transfer,-21593.27,1
+TRN-1430,2025-11-19,19,11,Pasha Bank,CardAccount,loan,Rent,129.99,0.008,0.00,0.050,350.00,-21633.88,-21763.87,0.00,33790.86,ExpressKredit,housing;monthly,-21897.62,1
+TRN-1431,2025-11-21,21,9,Kapital Bank,SavingsAccount,transfer_to_savings,Savings,42.80,0.010,0.43,0.000,350.00,-21763.87,-21807.10,42.80,33790.86,None,saving;transfer,-21791.95,1
+TRN-1432,2025-11-22,22,8,Kapital Bank,MainAccount,withdraw,Transport,85.75,0.010,0.86,0.000,350.00,-21807.10,-21893.71,42.80,33790.86,None,commute;daily,-22057.00,1
+TRN-1433,2025-11-22,22,8,ABB,MainAccount,loan,Electronics,135.78,0.012,0.00,0.065,350.00,-21893.71,-22029.49,0.00,33926.64,ManaTO,installment;purchase,-22166.89,1
+TRN-1434,2025-11-22,22,8,Pasha Bank,MainAccount,withdraw,Entertainment,95.69,0.008,0.77,0.050,350.00,-22029.49,-22125.95,0.00,33926.64,None,leisure;weekend,-22306.86,1
+TRN-1435,2025-11-23,23,7,ABB,MainAccount,deposit,Bonus,452.30,0.012,0.00,0.065,350.00,-22125.95,-21673.65,0.00,33926.64,None,income;bonus,-21849.82,1
+TRN-1436,2025-11-24,24,6,Pasha Bank,MainAccount,loan,Utilities,353.70,0.008,0.00,0.050,350.00,-21673.65,-22027.35,0.00,34280.34,ExpressKredit,urgent;bill,-21953.94,1
+TRN-1437,2025-11-26,26,4,Kapital Bank,MainAccount,withdraw,Utilities,153.92,0.010,1.54,0.000,350.00,-22027.35,-22182.81,0.00,34280.34,None,bill;monthly,-22291.04,1
+TRN-1438,2025-11-27,27,3,ABB,CardAccount,loan,Rent,151.08,0.012,0.00,0.065,350.00,-22182.81,-22333.89,0.00,34431.42,OneClick,housing;monthly,-22362.03,1
+TRN-1439,2025-11-27,27,3,Pasha Bank,MainAccount,loan,Utilities,226.39,0.008,0.00,0.050,350.00,-22333.89,-22560.28,0.00,34657.81,OneClick,urgent;bill,-22511.14,1
+TRN-1440,2025-11-28,28,2,Pasha Bank,CardAccount,withdraw,Utilities,106.15,0.008,0.85,0.050,350.00,-22560.28,-22667.28,0.00,34657.81,None,bill;monthly,-22767.70,1
+TRN-1441,2025-11-29,29,1,Unibank,CardAccount,withdraw,Transport,186.74,0.015,2.80,0.055,350.00,-22667.28,-22856.82,0.00,34657.81,None,commute;daily,-22882.75,1
+TRN-1442,2025-12-01,1,30,ABB,MainAccount,deposit,Refund,292.80,0.012,0.00,0.065,350.00,-22856.82,-22564.02,0.00,34657.81,None,cashback;refund,-22706.95,1
+TRN-1443,2025-12-02,2,29,Kapital Bank,MainAccount,deposit,Freelance,188.49,0.010,0.00,0.000,350.00,-22564.02,-22375.53,0.00,34657.81,None,income;side,-22694.07,1
+TRN-1444,2025-12-03,3,28,Pasha Bank,CardAccount,withdraw,Transport,164.32,0.008,1.31,0.050,350.00,-22375.53,-22541.16,0.00,34657.81,None,commute;daily,-22728.28,1
+TRN-1445,2025-12-03,3,28,Kapital Bank,CardAccount,loan,Electronics,385.77,0.010,0.00,0.000,350.00,-22541.16,-22926.93,0.00,35043.58,BankLoan,installment;purchase,-23186.38,1
+TRN-1446,2025-12-05,5,26,Kapital Bank,CardAccount,deposit,Freelance,251.33,0.010,0.00,0.000,350.00,-22926.93,-22675.60,0.00,35043.58,None,income;side,-22868.07,1
+TRN-1447,2025-12-05,5,26,Pasha Bank,MainAccount,withdraw,Utilities,102.08,0.008,0.82,0.050,350.00,-22675.60,-22778.50,0.00,35043.58,None,bill;monthly,-23040.84,1
+TRN-1448,2025-12-05,5,26,Unibank,CardAccount,transfer_to_savings,EmergencyFund,60.38,0.015,0.91,0.055,350.00,-22778.50,-22839.79,60.38,35043.58,None,saving;reserve,-23143.21,1
+TRN-1449,2025-12-06,6,25,ABB,MainAccount,loan,Emergency,350.33,0.012,0.00,0.065,350.00,-22839.79,-23190.12,0.00,35393.91,BankLoan,urgent;personal,-23502.65,1
+TRN-1450,2025-12-06,6,25,Pasha Bank,CardAccount,withdraw,Entertainment,116.39,0.008,0.93,0.050,350.00,-23190.12,-23307.44,0.00,35393.91,None,leisure;weekend,-23391.43,1
+TRN-1451,2025-12-07,7,24,Pasha Bank,MainAccount,withdraw,Transport,157.34,0.008,1.26,0.050,350.00,-23307.44,-23466.04,0.00,35393.91,None,commute;daily,-23570.72,1
+TRN-1452,2025-12-08,8,23,Unibank,CardAccount,loan,Emergency,330.16,0.015,0.00,0.055,350.00,-23466.04,-23796.20,0.00,35724.07,KreditEvi,urgent;personal,-24066.79,1
+TRN-1453,2025-12-08,8,23,Unibank,MainAccount,transfer_to_savings,EmergencyFund,78.01,0.015,1.17,0.055,350.00,-23796.20,-23875.38,78.01,35724.07,None,saving;reserve,-24101.35,1
+TRN-1454,2025-12-10,10,21,Pasha Bank,MainAccount,loan,Utilities,190.56,0.008,0.00,0.050,350.00,-23875.38,-24065.94,0.00,35914.63,ExpressKredit,urgent;bill,-24162.79,1
+TRN-1455,2025-12-11,11,20,Kapital Bank,CardAccount,loan,Rent,262.07,0.010,0.00,0.000,350.00,-24065.94,-24328.01,0.00,36176.70,ExpressKredit,housing;monthly,-24431.59,1
+TRN-1456,2025-12-11,11,20,Kapital Bank,CardAccount,loan,Utilities,268.97,0.010,0.00,0.000,350.00,-24328.01,-24596.98,0.00,36445.67,KreditEvi,urgent;bill,-24774.67,1
+TRN-1457,2025-12-12,12,19,Unibank,MainAccount,loan,Emergency,221.92,0.015,0.00,0.055,350.00,-24596.98,-24818.90,0.00,36667.59,KreditEvi,urgent;personal,-24977.46,1
+TRN-1458,2025-12-12,12,19,Kapital Bank,MainAccount,withdraw,Transport,109.99,0.010,1.10,0.000,350.00,-24818.90,-24929.99,0.00,36667.59,None,commute;daily,-25093.19,1
+TRN-1459,2025-12-13,13,18,Pasha Bank,MainAccount,loan,Electronics,115.64,0.008,0.00,0.050,350.00,-24929.99,-25045.63,0.00,36783.23,ManaTO,installment;purchase,-25312.53,1
+TRN-1460,2025-12-14,14,17,ABB,CardAccount,deposit,Freelance,328.28,0.012,0.00,0.065,350.00,-25045.63,-24717.35,0.00,36783.23,None,income;side,-24781.92,1
+TRN-1461,2025-12-16,16,15,Kapital Bank,MainAccount,loan,Electronics,295.95,0.010,0.00,0.000,350.00,-24717.35,-25013.30,0.00,37079.18,BankLoan,installment;purchase,-25198.20,1
+TRN-1462,2025-12-16,16,15,Pasha Bank,SavingsAccount,transfer_to_savings,EmergencyFund,43.73,0.008,0.35,0.050,350.00,-25013.30,-25057.38,43.73,37079.18,None,saving;reserve,-25105.79,1
+TRN-1463,2025-12-16,16,15,Kapital Bank,MainAccount,loan,Rent,236.09,0.010,0.00,0.000,350.00,-25057.38,-25293.47,0.00,37315.27,OneClick,housing;monthly,-25485.41,1
+TRN-1464,2025-12-16,16,15,Unibank,CardAccount,withdraw,Entertainment,49.26,0.015,0.74,0.055,350.00,-25293.47,-25343.47,0.00,37315.27,None,leisure;weekend,-25502.95,1
+TRN-1465,2025-12-17,17,14,Pasha Bank,MainAccount,loan,Rent,284.70,0.008,0.00,0.050,350.00,-25343.47,-25628.17,0.00,37599.97,KreditEvi,housing;monthly,-25705.99,1
+TRN-1466,2025-12-17,17,14,Pasha Bank,MainAccount,loan,Electronics,223.19,0.008,0.00,0.050,350.00,-25628.17,-25851.36,0.00,37823.16,BankLoan,installment;purchase,-25923.67,1
+TRN-1467,2025-12-18,18,13,ABB,CardAccount,deposit,Salary,1504.90,0.012,0.00,0.065,350.00,-25851.36,-24346.46,0.00,37823.16,None,income;monthly,-24492.40,1
+TRN-1468,2025-12-19,19,12,Kapital Bank,MainAccount,loan,Emergency,230.66,0.010,0.00,0.000,350.00,-24346.46,-24577.12,0.00,38053.82,OneClick,urgent;personal,-24661.20,1
+TRN-1469,2025-12-19,19,12,Pasha Bank,MainAccount,withdraw,Entertainment,90.58,0.008,0.72,0.050,350.00,-24577.12,-24668.42,0.00,38053.82,None,leisure;weekend,-24840.27,1
+TRN-1470,2025-12-19,19,12,Kapital Bank,MainAccount,loan,Rent,201.09,0.010,0.00,0.000,350.00,-24668.42,-24869.51,0.00,38254.91,OneClick,housing;monthly,-25006.57,1
+TRN-1471,2025-12-19,19,12,Pasha Bank,MainAccount,loan,Electronics,433.14,0.008,0.00,0.050,350.00,-24869.51,-25302.65,0.00,38688.05,BankLoan,installment;purchase,-25487.79,1
+TRN-1472,2025-12-20,20,11,Pasha Bank,MainAccount,withdraw,Entertainment,147.14,0.008,1.18,0.050,350.00,-25302.65,-25450.97,0.00,38688.05,None,leisure;weekend,-25554.00,1
+TRN-1473,2025-12-22,22,9,Pasha Bank,MainAccount,loan,Rent,271.04,0.008,0.00,0.050,350.00,-25450.97,-25722.01,0.00,38959.09,ManaTO,housing;monthly,-25765.85,1
+TRN-1474,2025-12-24,24,7,Kapital Bank,MainAccount,loan,Electronics,178.70,0.010,0.00,0.000,350.00,-25722.01,-25900.71,0.00,39137.79,KreditEvi,installment;purchase,-26034.79,1
+TRN-1475,2025-12-24,24,7,Pasha Bank,MainAccount,deposit,Refund,210.42,0.008,0.00,0.050,350.00,-25900.71,-25690.29,0.00,39137.79,None,cashback;refund,-25839.22,1
+TRN-1476,2025-12-24,24,7,Unibank,CardAccount,loan,Electronics,289.72,0.015,0.00,0.055,350.00,-25690.29,-25980.01,0.00,39427.51,ManaTO,installment;purchase,-25954.31,1
+TRN-1477,2025-12-25,25,6,Pasha Bank,MainAccount,loan,Rent,135.85,0.008,0.00,0.050,350.00,-25980.01,-26115.86,0.00,39563.36,OneClick,housing;monthly,-26206.48,1
+TRN-1478,2025-12-27,27,4,Unibank,CardAccount,loan,Electronics,401.77,0.015,0.00,0.055,350.00,-26115.86,-26517.63,0.00,39965.13,ManaTO,installment;purchase,-26553.08,1
+TRN-1479,2025-12-28,28,3,Unibank,SavingsAccount,transfer_to_savings,EmergencyFund,71.66,0.015,1.07,0.055,350.00,-26517.63,-26590.36,71.66,39965.13,None,saving;reserve,-26571.09,1
+TRN-1480,2025-12-29,29,2,Pasha Bank,MainAccount,loan,Emergency,374.70,0.008,0.00,0.050,350.00,-26590.36,-26965.06,0.00,40339.83,OneClick,urgent;personal,-26884.59,1
+TRN-1481,2025-12-29,29,2,ABB,CardAccount,deposit,Freelance,140.33,0.012,0.00,0.065,350.00,-26965.06,-26824.73,0.00,40339.83,None,income;side,-26771.64,1
+TRN-1482,2025-12-30,30,1,ABB,MainAccount,transfer_to_savings,Savings,28.14,0.012,0.34,0.065,350.00,-26824.73,-26853.21,28.14,40339.83,None,saving;transfer,-26779.18,1
+TRN-1483,2025-12-30,30,1,Pasha Bank,MainAccount,deposit,Bonus,453.47,0.008,0.00,0.050,350.00,-26853.21,-26399.74,28.14,40339.83,None,income;bonus,-26493.98,1
+TRN-1484,2025-12-30,30,1,Kapital Bank,MainAccount,loan,Electronics,389.97,0.010,0.00,0.000,350.00,-26399.74,-26789.71,0.00,40729.80,BankLoan,installment;purchase,-26786.06,1
+TRN-1485,2025-12-31,31,0,ABB,MainAccount,deposit,Refund,180.12,0.012,0.00,0.065,350.00,-26789.71,-26609.59,0.00,40729.80,None,cashback;refund,-26558.51,1
+TRN-1486,2025-12-31,31,0,Unibank,CardAccount,loan,Electronics,343.15,0.015,0.00,0.055,350.00,-26609.59,-26952.74,0.00,41072.95,KreditEvi,installment;purchase,-26949.97,1
+TRN-1487,2025-12-31,31,0,Pasha Bank,MainAccount,loan,Utilities,404.12,0.008,0.00,0.050,350.00,-26952.74,-27356.86,0.00,41477.07,ManaTO,urgent;bill,-27279.51,1
+TRN-1488,2025-12-31,31,0,Pasha Bank,MainAccount,deposit,Bonus,447.54,0.008,0.00,0.050,350.00,-27356.86,-26909.32,0.00,41477.07,None,income;bonus,-26814.49,1
+TRN-1489,2026-01-01,1,30,Pasha Bank,MainAccount,deposit,Refund,295.70,0.008,0.00,0.050,350.00,-26909.32,-26613.62,0.00,41477.07,None,cashback;refund,-26855.05,1
+TRN-1490,2026-01-01,1,30,ABB,MainAccount,loan,Emergency,298.15,0.012,0.00,0.065,350.00,-26613.62,-26911.77,0.00,41775.22,BankLoan,urgent;personal,-27073.93,1
+TRN-1491,2026-01-03,3,28,Unibank,CardAccount,loan,Rent,105.70,0.015,0.00,0.055,350.00,-26911.77,-27017.47,0.00,41880.92,OneClick,housing;monthly,-27256.32,1
+TRN-1492,2026-01-03,3,28,Unibank,MainAccount,withdraw,Shopping,52.49,0.015,0.79,0.055,350.00,-27017.47,-27070.75,0.00,41880.92,None,retail;lifestyle,-27242.83,1
+TRN-1493,2026-01-03,3,28,Kapital Bank,MainAccount,loan,Electronics,155.64,0.010,0.00,0.000,350.00,-27070.75,-27226.39,0.00,42036.56,KreditEvi,installment;purchase,-27559.19,1
+TRN-1494,2026-01-04,4,27,ABB,MainAccount,loan,Electronics,332.58,0.012,0.00,0.065,350.00,-27226.39,-27558.97,0.00,42369.14,OneClick,installment;purchase,-27894.49,1
+TRN-1495,2026-01-05,5,26,ABB,MainAccount,withdraw,Utilities,100.14,0.012,1.20,0.065,350.00,-27558.97,-27660.31,0.00,42369.14,None,bill;monthly,-27976.69,1
+TRN-1496,2026-01-05,5,26,Unibank,MainAccount,loan,Rent,127.28,0.015,0.00,0.055,350.00,-27660.31,-27787.59,0.00,42496.42,ExpressKredit,housing;monthly,-28067.52,1
+TRN-1497,2026-01-05,5,26,Pasha Bank,MainAccount,loan,Electronics,385.99,0.008,0.00,0.050,350.00,-27787.59,-28173.58,0.00,42882.41,BankLoan,installment;purchase,-28327.19,1
+TRN-1498,2026-01-05,5,26,Pasha Bank,MainAccount,loan,Rent,131.27,0.008,0.00,0.050,350.00,-28173.58,-28304.85,0.00,43013.68,ManaTO,housing;monthly,-28617.99,1
+TRN-1499,2026-01-05,5,26,ABB,MainAccount,deposit,Freelance,158.64,0.012,0.00,0.065,350.00,-28304.85,-28146.21,0.00,43013.68,None,income;side,-28267.60,1
+TRN-1500,2026-01-06,6,25,Kapital Bank,MainAccount,transfer_to_savings,Savings,51.83,0.010,0.52,0.000,350.00,-28146.21,-28198.56,51.83,43013.68,None,saving;transfer,-28528.77,1
+TRN-1501,2026-01-06,6,25,Kapital Bank,MainAccount,loan,Emergency,319.83,0.010,0.00,0.000,350.00,-28198.56,-28518.39,0.00,43333.51,OneClick,urgent;personal,-28602.52,1
+TRN-1502,2026-01-07,7,24,Pasha Bank,MainAccount,withdraw,Food,198.28,0.008,1.59,0.050,350.00,-28518.39,-28718.26,0.00,43333.51,None,grocery;daily,-29004.46,1
+TRN-1503,2026-01-09,9,22,Unibank,MainAccount,deposit,Refund,148.98,0.015,0.00,0.055,350.00,-28718.26,-28569.28,0.00,43333.51,None,cashback;refund,-28760.35,1
+TRN-1504,2026-01-10,10,21,Kapital Bank,CardAccount,loan,Utilities,186.86,0.010,0.00,0.000,350.00,-28569.28,-28756.14,0.00,43520.37,ExpressKredit,urgent;bill,-28892.64,1
+TRN-1505,2026-01-11,11,20,ABB,MainAccount,transfer_to_savings,EmergencyFund,32.33,0.012,0.39,0.065,350.00,-28756.14,-28788.86,32.33,43520.37,None,saving;reserve,-28914.99,1
+TRN-1506,2026-01-12,12,19,Kapital Bank,CardAccount,deposit,Bonus,376.16,0.010,0.00,0.000,350.00,-28788.86,-28412.70,32.33,43520.37,None,income;bonus,-28482.57,1
+TRN-1507,2026-01-13,13,18,Kapital Bank,SavingsAccount,transfer_to_savings,EmergencyFund,58.28,0.010,0.58,0.000,350.00,-28412.70,-28471.56,90.61,43520.37,None,saving;reserve,-28725.39,1
+TRN-1508,2026-01-14,14,17,Unibank,MainAccount,withdraw,Transport,37.72,0.015,0.57,0.055,350.00,-28471.56,-28509.85,90.61,43520.37,None,commute;daily,-28541.93,1
+TRN-1509,2026-01-15,15,16,Pasha Bank,MainAccount,deposit,Freelance,276.45,0.008,0.00,0.050,350.00,-28509.85,-28233.40,90.61,43520.37,None,income;side,-28231.70,1
+TRN-1510,2026-01-15,15,16,Unibank,MainAccount,deposit,Salary,912.41,0.015,0.00,0.055,350.00,-28233.40,-27320.99,90.61,43520.37,None,income;monthly,-27518.74,1
+TRN-1511,2026-01-15,15,16,Unibank,CardAccount,loan,Electronics,320.00,0.015,0.00,0.055,350.00,-27320.99,-27640.99,0.00,43840.37,ExpressKredit,installment;purchase,-27689.87,1
+TRN-1512,2026-01-15,15,16,Pasha Bank,CardAccount,loan,Emergency,197.11,0.008,0.00,0.050,350.00,-27640.99,-27838.10,0.00,44037.48,KreditEvi,urgent;personal,-28072.76,1
+TRN-1513,2026-01-15,15,16,Kapital Bank,MainAccount,loan,Electronics,236.76,0.010,0.00,0.000,350.00,-27838.10,-28074.86,0.00,44274.24,ManaTO,installment;purchase,-28247.11,1
+TRN-1514,2026-01-16,16,15,Pasha Bank,MainAccount,withdraw,Utilities,22.16,0.008,0.18,0.050,350.00,-28074.86,-28097.20,0.00,44274.24,None,bill;monthly,-28321.42,1
+TRN-1515,2026-01-17,17,14,Pasha Bank,MainAccount,loan,Utilities,208.25,0.008,0.00,0.050,350.00,-28097.20,-28305.45,0.00,44482.49,OneClick,urgent;bill,-28512.20,1
+TRN-1516,2026-01-17,17,14,Kapital Bank,CardAccount,loan,Emergency,273.74,0.010,0.00,0.000,350.00,-28305.45,-28579.19,0.00,44756.23,KreditEvi,urgent;personal,-28676.98,1
+TRN-1517,2026-01-18,18,13,ABB,MainAccount,loan,Emergency,362.42,0.012,0.00,0.065,350.00,-28579.19,-28941.61,0.00,45118.65,KreditEvi,urgent;personal,-28974.22,1
+TRN-1518,2026-01-19,19,12,Unibank,MainAccount,deposit,Salary,1201.51,0.015,0.00,0.055,350.00,-28941.61,-27740.10,0.00,45118.65,None,income;monthly,-27846.18,1
+TRN-1519,2026-01-19,19,12,Unibank,MainAccount,loan,Utilities,273.65,0.015,0.00,0.055,350.00,-27740.10,-28013.75,0.00,45392.30,ExpressKredit,urgent;bill,-28138.52,1
+TRN-1520,2026-01-21,21,10,Pasha Bank,MainAccount,withdraw,Utilities,87.21,0.008,0.70,0.050,350.00,-28013.75,-28101.66,0.00,45392.30,None,bill;monthly,-28237.78,1
+TRN-1521,2026-01-21,21,10,Unibank,MainAccount,withdraw,Healthcare,161.78,0.015,2.43,0.055,350.00,-28101.66,-28265.87,0.00,45392.30,None,medical;urgent,-28409.20,1
+TRN-1522,2026-01-23,23,8,Unibank,MainAccount,loan,Utilities,185.59,0.015,0.00,0.055,350.00,-28265.87,-28451.46,0.00,45577.89,BankLoan,urgent;bill,-28541.19,1
+TRN-1523,2026-01-25,25,6,Kapital Bank,MainAccount,loan,Utilities,293.50,0.010,0.00,0.000,350.00,-28451.46,-28744.96,0.00,45871.39,BankLoan,urgent;bill,-28855.34,1
+TRN-1524,2026-01-25,25,6,Kapital Bank,MainAccount,loan,Electronics,194.94,0.010,0.00,0.000,350.00,-28744.96,-28939.90,0.00,46066.33,ManaTO,installment;purchase,-28956.59,1
+TRN-1525,2026-01-26,26,5,Unibank,CardAccount,transfer_to_savings,Savings,33.39,0.015,0.50,0.055,350.00,-28939.90,-28973.79,33.39,46066.33,None,saving;transfer,-28997.03,1
+TRN-1526,2026-01-26,26,5,Unibank,MainAccount,withdraw,Food,194.17,0.015,2.91,0.055,350.00,-28973.79,-29170.87,33.39,46066.33,None,grocery;daily,-29099.54,1
+TRN-1527,2026-01-28,28,3,ABB,MainAccount,loan,Rent,102.79,0.012,0.00,0.065,350.00,-29170.87,-29273.66,0.00,46169.12,OneClick,housing;monthly,-29340.43,1
+TRN-1528,2026-01-29,29,2,ABB,MainAccount,withdraw,Utilities,107.42,0.012,1.29,0.065,350.00,-29273.66,-29382.37,0.00,46169.12,None,bill;monthly,-29359.61,1
+TRN-1529,2026-01-29,29,2,Pasha Bank,CardAccount,withdraw,Utilities,163.82,0.008,1.31,0.050,350.00,-29382.37,-29547.50,0.00,46169.12,None,bill;monthly,-29536.93,1
+TRN-1530,2026-01-29,29,2,Kapital Bank,MainAccount,loan,Rent,108.37,0.010,0.00,0.000,350.00,-29547.50,-29655.87,0.00,46277.49,ExpressKredit,housing;monthly,-29699.34,1
+TRN-1531,2026-01-31,31,0,Unibank,CardAccount,withdraw,Food,169.38,0.015,2.54,0.055,350.00,-29655.87,-29827.79,0.00,46277.49,None,grocery;daily,-29846.20,1
+TRN-1532,2026-02-01,1,27,ABB,MainAccount,deposit,Freelance,170.14,0.012,0.00,0.065,350.00,-29827.79,-29657.65,0.00,46277.49,None,income;side,-29747.63,1
+TRN-1533,2026-02-03,3,25,Kapital Bank,MainAccount,withdraw,Food,19.22,0.010,0.19,0.000,350.00,-29657.65,-29677.06,0.00,46277.49,None,grocery;daily,-29947.06,1
+TRN-1534,2026-02-03,3,25,Pasha Bank,MainAccount,withdraw,Transport,106.28,0.008,0.85,0.050,350.00,-29677.06,-29784.19,0.00,46277.49,None,commute;daily,-29914.76,1
+TRN-1535,2026-02-03,3,25,Unibank,MainAccount,loan,Rent,126.19,0.015,0.00,0.055,350.00,-29784.19,-29910.38,0.00,46403.68,ExpressKredit,housing;monthly,-30226.06,1
+TRN-1536,2026-02-04,4,24,Kapital Bank,MainAccount,loan,Electronics,397.82,0.010,0.00,0.000,350.00,-29910.38,-30308.20,0.00,46801.50,BankLoan,installment;purchase,-30443.00,1
+TRN-1537,2026-02-05,5,23,ABB,MainAccount,loan,Electronics,181.76,0.012,0.00,0.065,350.00,-30308.20,-30489.96,0.00,46983.26,OneClick,installment;purchase,-30768.71,1
+TRN-1538,2026-02-07,7,21,Unibank,MainAccount,loan,Emergency,257.35,0.015,0.00,0.055,350.00,-30489.96,-30747.31,0.00,47240.61,KreditEvi,urgent;personal,-30936.05,1
+TRN-1539,2026-02-07,7,21,ABB,MainAccount,deposit,Freelance,180.09,0.012,0.00,0.065,350.00,-30747.31,-30567.22,0.00,47240.61,None,income;side,-30740.62,1
+TRN-1540,2026-02-08,8,20,Unibank,MainAccount,loan,Electronics,389.24,0.015,0.00,0.055,350.00,-30567.22,-30956.46,0.00,47629.85,ExpressKredit,installment;purchase,-31235.57,1
+TRN-1541,2026-02-09,9,19,ABB,MainAccount,loan,Emergency,438.94,0.012,0.00,0.065,350.00,-30956.46,-31395.40,0.00,48068.79,BankLoan,urgent;personal,-31538.27,1
+TRN-1542,2026-02-09,9,19,ABB,MainAccount,loan,Emergency,110.88,0.012,0.00,0.065,350.00,-31395.40,-31506.28,0.00,48179.67,BankLoan,urgent;personal,-31557.04,1
+TRN-1543,2026-02-10,10,18,Kapital Bank,MainAccount,loan,Utilities,381.36,0.010,0.00,0.000,350.00,-31506.28,-31887.64,0.00,48561.03,OneClick,urgent;bill,-32127.85,1
+TRN-1544,2026-02-10,10,18,Unibank,MainAccount,deposit,Freelance,80.52,0.015,0.00,0.055,350.00,-31887.64,-31807.12,0.00,48561.03,None,income;side,-31857.73,1
+TRN-1545,2026-02-11,11,17,ABB,CardAccount,withdraw,Healthcare,27.65,0.012,0.33,0.065,350.00,-31807.12,-31835.10,0.00,48561.03,None,medical;urgent,-31941.35,1
+TRN-1546,2026-02-12,12,16,Unibank,MainAccount,loan,Utilities,169.21,0.015,0.00,0.055,350.00,-31835.10,-32004.31,0.00,48730.24,BankLoan,urgent;bill,-32041.80,1
+TRN-1547,2026-02-14,14,14,Unibank,MainAccount,withdraw,Transport,35.73,0.015,0.54,0.055,350.00,-32004.31,-32040.58,0.00,48730.24,None,commute;daily,-32025.16,1
+TRN-1548,2026-02-14,14,14,Unibank,MainAccount,loan,Rent,387.59,0.015,0.00,0.055,350.00,-32040.58,-32428.17,0.00,49117.83,BankLoan,housing;monthly,-32533.22,1
+TRN-1549,2026-02-15,15,13,Pasha Bank,CardAccount,loan,Emergency,417.91,0.008,0.00,0.050,350.00,-32428.17,-32846.08,0.00,49535.74,KreditEvi,urgent;personal,-33001.02,1
+TRN-1550,2026-02-15,15,13,Kapital Bank,MainAccount,deposit,Freelance,240.66,0.010,0.00,0.000,350.00,-32846.08,-32605.42,0.00,49535.74,None,income;side,-32701.22,1
+TRN-1551,2026-02-16,16,12,Pasha Bank,CardAccount,loan,Electronics,234.06,0.008,0.00,0.050,350.00,-32605.42,-32839.48,0.00,49769.80,BankLoan,installment;purchase,-33007.63,1
+TRN-1552,2026-02-16,16,12,Kapital Bank,MainAccount,withdraw,Entertainment,176.92,0.010,1.77,0.000,350.00,-32839.48,-33018.17,0.00,49769.80,None,leisure;weekend,-32973.03,1
+TRN-1553,2026-02-16,16,12,ABB,CardAccount,loan,Rent,220.41,0.012,0.00,0.065,350.00,-33018.17,-33238.58,0.00,49990.21,ExpressKredit,housing;monthly,-33324.93,1
+TRN-1554,2026-02-16,16,12,Pasha Bank,CardAccount,loan,Utilities,211.61,0.008,0.00,0.050,350.00,-33238.58,-33450.19,0.00,50201.82,OneClick,urgent;bill,-33664.28,1
+TRN-1555,2026-02-17,17,11,ABB,CardAccount,loan,Rent,285.30,0.012,0.00,0.065,350.00,-33450.19,-33735.49,0.00,50487.12,ExpressKredit,housing;monthly,-33679.10,1
+TRN-1556,2026-02-18,18,10,Kapital Bank,MainAccount,loan,Emergency,193.28,0.010,0.00,0.000,350.00,-33735.49,-33928.77,0.00,50680.40,ManaTO,urgent;personal,-33927.48,1
+TRN-1557,2026-02-19,19,9,Kapital Bank,MainAccount,withdraw,Shopping,84.51,0.010,0.85,0.000,350.00,-33928.77,-34014.13,0.00,50680.40,None,retail;lifestyle,-33984.04,1
+TRN-1558,2026-02-19,19,9,Kapital Bank,MainAccount,loan,Electronics,382.17,0.010,0.00,0.000,350.00,-34014.13,-34396.30,0.00,51062.57,KreditEvi,installment;purchase,-34346.03,1
+TRN-1559,2026-02-20,20,8,Unibank,MainAccount,withdraw,Transport,208.99,0.015,3.13,0.055,350.00,-34396.30,-34608.42,0.00,51062.57,None,commute;daily,-34644.25,1
+TRN-1560,2026-02-22,22,6,Kapital Bank,MainAccount,deposit,Refund,208.06,0.010,0.00,0.000,350.00,-34608.42,-34400.36,0.00,51062.57,None,cashback;refund,-34523.96,1
+TRN-1561,2026-02-22,22,6,Unibank,CardAccount,loan,Emergency,310.58,0.015,0.00,0.055,350.00,-34400.36,-34710.94,0.00,51373.15,ManaTO,urgent;personal,-34739.80,1
+TRN-1562,2026-02-22,22,6,Unibank,MainAccount,loan,Emergency,382.26,0.015,0.00,0.055,350.00,-34710.94,-35093.20,0.00,51755.41,KreditEvi,urgent;personal,-35070.63,1
+TRN-1563,2026-02-23,23,5,ABB,CardAccount,loan,Emergency,305.31,0.012,0.00,0.065,350.00,-35093.20,-35398.51,0.00,52060.72,OneClick,urgent;personal,-35351.93,1
+TRN-1564,2026-02-24,24,4,ABB,MainAccount,withdraw,Transport,157.95,0.012,1.90,0.065,350.00,-35398.51,-35558.36,0.00,52060.72,None,commute;daily,-35533.58,1
+TRN-1565,2026-02-26,26,2,Unibank,MainAccount,loan,Electronics,147.76,0.015,0.00,0.055,350.00,-35558.36,-35706.12,0.00,52208.48,OneClick,installment;purchase,-35645.38,1
+TRN-1566,2026-02-26,26,2,Pasha Bank,MainAccount,loan,Rent,327.21,0.008,0.00,0.050,350.00,-35706.12,-36033.33,0.00,52535.69,OneClick,housing;monthly,-35979.39,1
+TRN-1567,2026-02-27,27,1,ABB,MainAccount,loan,Emergency,232.43,0.012,0.00,0.065,350.00,-36033.33,-36265.76,0.00,52768.12,KreditEvi,urgent;personal,-36359.88,1
+TRN-1568,2026-02-28,28,0,Unibank,MainAccount,withdraw,Entertainment,92.24,0.015,1.38,0.055,350.00,-36265.76,-36359.38,0.00,52768.12,None,leisure;weekend,-36210.92,1
+TRN-1569,2026-02-28,28,0,Unibank,MainAccount,loan,Electronics,422.36,0.015,0.00,0.055,350.00,-36359.38,-36781.74,0.00,53190.48,ExpressKredit,installment;purchase,-36842.10,1
+TRN-1570,2026-03-02,2,29,Unibank,MainAccount,loan,Utilities,183.30,0.015,0.00,0.055,350.00,-36781.74,-36965.04,0.00,53373.78,KreditEvi,urgent;bill,-37286.21,1
+TRN-1571,2026-03-04,4,27,Unibank,CardAccount,withdraw,Healthcare,144.21,0.015,2.16,0.055,350.00,-36965.04,-37111.41,0.00,53373.78,None,medical;urgent,-37221.51,1
+TRN-1572,2026-03-05,5,26,Pasha Bank,MainAccount,loan,Emergency,187.34,0.008,0.00,0.050,350.00,-37111.41,-37298.75,0.00,53561.12,ManaTO,urgent;personal,-37545.12,1
+TRN-1573,2026-03-06,6,25,Unibank,SavingsAccount,transfer_to_savings,EmergencyFund,63.96,0.015,0.96,0.055,350.00,-37298.75,-37363.67,63.96,53561.12,None,saving;reserve,-37434.51,1
+TRN-1574,2026-03-06,6,25,Pasha Bank,MainAccount,withdraw,Shopping,83.76,0.008,0.67,0.050,350.00,-37363.67,-37448.10,63.96,53561.12,None,retail;lifestyle,-37679.26,1
+TRN-1575,2026-03-07,7,24,Pasha Bank,CardAccount,transfer_to_savings,Savings,29.76,0.008,0.24,0.050,350.00,-37448.10,-37478.10,93.72,53561.12,None,saving;transfer,-37782.20,1
+TRN-1576,2026-03-07,7,24,Unibank,CardAccount,loan,Electronics,191.39,0.015,0.00,0.055,350.00,-37478.10,-37669.49,0.00,53752.51,ManaTO,installment;purchase,-37973.46,1
+TRN-1577,2026-03-07,7,24,Kapital Bank,MainAccount,withdraw,Utilities,163.72,0.010,1.64,0.000,350.00,-37669.49,-37834.85,0.00,53752.51,None,bill;monthly,-38011.15,1
+TRN-1578,2026-03-07,7,24,Unibank,MainAccount,loan,Rent,346.58,0.015,0.00,0.055,350.00,-37834.85,-38181.43,0.00,54099.09,BankLoan,housing;monthly,-38250.97,1
+TRN-1579,2026-03-07,7,24,Kapital Bank,MainAccount,withdraw,Shopping,42.99,0.010,0.43,0.000,350.00,-38181.43,-38224.85,0.00,54099.09,None,retail;lifestyle,-38521.51,1
+TRN-1580,2026-03-07,7,24,Kapital Bank,MainAccount,withdraw,Shopping,156.41,0.010,1.56,0.000,350.00,-38224.85,-38382.82,0.00,54099.09,None,retail;lifestyle,-38511.87,1
+TRN-1581,2026-03-07,7,24,ABB,MainAccount,deposit,Bonus,233.14,0.012,0.00,0.065,350.00,-38382.82,-38149.68,0.00,54099.09,None,income;bonus,-38460.28,1
+TRN-1582,2026-03-08,8,23,Pasha Bank,MainAccount,loan,Electronics,101.34,0.008,0.00,0.050,350.00,-38149.68,-38251.02,0.00,54200.43,ManaTO,installment;purchase,-38486.99,1
+TRN-1583,2026-03-09,9,22,Pasha Bank,MainAccount,loan,Utilities,172.43,0.008,0.00,0.050,350.00,-38251.02,-38423.45,0.00,54372.86,KreditEvi,urgent;bill,-38466.64,1
+TRN-1584,2026-03-11,11,20,Pasha Bank,MainAccount,withdraw,Transport,174.82,0.008,1.40,0.050,350.00,-38423.45,-38599.67,0.00,54372.86,None,commute;daily,-38762.51,1
+TRN-1585,2026-03-11,11,20,ABB,MainAccount,loan,Rent,164.71,0.012,0.00,0.065,350.00,-38599.67,-38764.38,0.00,54537.57,BankLoan,housing;monthly,-38954.64,1
+TRN-1586,2026-03-11,11,20,Pasha Bank,MainAccount,loan,Rent,262.77,0.008,0.00,0.050,350.00,-38764.38,-39027.15,0.00,54800.34,OneClick,housing;monthly,-39091.14,1
+TRN-1587,2026-03-12,12,19,Unibank,MainAccount,loan,Utilities,130.00,0.015,0.00,0.055,350.00,-39027.15,-39157.15,0.00,54930.34,KreditEvi,urgent;bill,-39220.44,1
+TRN-1588,2026-03-13,13,18,Pasha Bank,CardAccount,transfer_to_savings,Savings,70.45,0.008,0.56,0.050,350.00,-39157.15,-39228.16,70.45,54930.34,None,saving;transfer,-39280.19,1
+TRN-1589,2026-03-14,14,17,Pasha Bank,MainAccount,loan,Rent,300.45,0.008,0.00,0.050,350.00,-39228.16,-39528.61,0.00,55230.79,OneClick,housing;monthly,-39664.52,1
+TRN-1590,2026-03-14,14,17,Unibank,MainAccount,loan,Utilities,275.74,0.015,0.00,0.055,350.00,-39528.61,-39804.35,0.00,55506.53,ExpressKredit,urgent;bill,-39852.73,1
+TRN-1591,2026-03-15,15,16,Kapital Bank,CardAccount,deposit,Refund,93.59,0.010,0.00,0.000,350.00,-39804.35,-39710.76,0.00,55506.53,None,cashback;refund,-39700.98,1
+TRN-1592,2026-03-15,15,16,Kapital Bank,CardAccount,loan,Rent,127.43,0.010,0.00,0.000,350.00,-39710.76,-39838.19,0.00,55633.96,BankLoan,housing;monthly,-40039.67,1
+TRN-1593,2026-03-15,15,16,Kapital Bank,CardAccount,loan,Utilities,130.46,0.010,0.00,0.000,350.00,-39838.19,-39968.65,0.00,55764.42,ExpressKredit,urgent;bill,-40117.36,1
+TRN-1594,2026-03-15,15,16,ABB,MainAccount,deposit,Salary,1607.90,0.012,0.00,0.065,350.00,-39968.65,-38360.75,0.00,55764.42,None,income;monthly,-38448.52,1
+TRN-1595,2026-03-15,15,16,Pasha Bank,MainAccount,deposit,Freelance,85.94,0.008,0.00,0.050,350.00,-38360.75,-38274.81,0.00,55764.42,None,income;side,-38372.07,1
+TRN-1596,2026-03-15,15,16,Unibank,SavingsAccount,transfer_to_savings,EmergencyFund,72.05,0.015,1.08,0.055,350.00,-38274.81,-38347.94,72.05,55764.42,None,saving;reserve,-38366.30,1
+TRN-1597,2026-03-16,16,15,Pasha Bank,MainAccount,loan,Rent,300.21,0.008,0.00,0.050,350.00,-38347.94,-38648.15,0.00,56064.63,BankLoan,housing;monthly,-38885.53,1
+TRN-1598,2026-03-17,17,14,ABB,MainAccount,loan,Rent,113.57,0.012,0.00,0.065,350.00,-38648.15,-38761.72,0.00,56178.20,KreditEvi,housing;monthly,-38814.28,1
+TRN-1599,2026-03-17,17,14,Unibank,MainAccount,withdraw,Transport,198.38,0.015,2.98,0.055,350.00,-38761.72,-38963.08,0.00,56178.20,None,commute;daily,-39196.62,1
+TRN-1600,2026-03-17,17,14,ABB,MainAccount,loan,Rent,400.38,0.012,0.00,0.065,350.00,-38963.08,-39363.46,0.00,56578.58,ManaTO,housing;monthly,-39339.89,1
+TRN-1601,2026-03-17,17,14,Kapital Bank,MainAccount,loan,Rent,370.91,0.010,0.00,0.000,350.00,-39363.46,-39734.37,0.00,56949.49,KreditEvi,housing;monthly,-39900.63,1
+TRN-1602,2026-03-18,18,13,Pasha Bank,MainAccount,deposit,Salary,1069.14,0.008,0.00,0.050,350.00,-39734.37,-38665.23,0.00,56949.49,None,income;monthly,-38838.65,1
+TRN-1603,2026-03-18,18,13,Pasha Bank,MainAccount,loan,Electronics,387.36,0.008,0.00,0.050,350.00,-38665.23,-39052.59,0.00,57336.85,ExpressKredit,installment;purchase,-39069.39,1
+TRN-1604,2026-03-19,19,12,Unibank,MainAccount,loan,Rent,147.48,0.015,0.00,0.055,350.00,-39052.59,-39200.07,0.00,57484.33,ExpressKredit,housing;monthly,-39184.65,1
+TRN-1605,2026-03-19,19,12,Unibank,MainAccount,loan,Emergency,392.94,0.015,0.00,0.055,350.00,-39200.07,-39593.01,0.00,57877.27,OneClick,urgent;personal,-39806.08,1
+TRN-1606,2026-03-21,21,10,Unibank,CardAccount,withdraw,Healthcare,51.81,0.015,0.78,0.055,350.00,-39593.01,-39645.60,0.00,57877.27,None,medical;urgent,-39751.14,1
+TRN-1607,2026-03-23,23,8,Pasha Bank,MainAccount,withdraw,Healthcare,203.85,0.008,1.63,0.050,350.00,-39645.60,-39851.08,0.00,57877.27,None,medical;urgent,-39855.16,1
+TRN-1608,2026-03-24,24,7,Kapital Bank,MainAccount,loan,Rent,162.15,0.010,0.00,0.000,350.00,-39851.08,-40013.23,0.00,58039.42,BankLoan,housing;monthly,-40034.27,1
+TRN-1609,2026-03-25,25,6,ABB,CardAccount,loan,Electronics,362.14,0.012,0.00,0.065,350.00,-40013.23,-40375.37,0.00,58401.56,ManaTO,installment;purchase,-40469.40,1
+TRN-1610,2026-03-25,25,6,Pasha Bank,MainAccount,loan,Emergency,399.99,0.008,0.00,0.050,350.00,-40375.37,-40775.36,0.00,58801.55,OneClick,urgent;personal,-40763.38,1
+TRN-1611,2026-03-26,26,5,ABB,CardAccount,withdraw,Entertainment,14.21,0.012,0.17,0.065,350.00,-40775.36,-40789.74,0.00,58801.55,None,leisure;weekend,-40741.56,1
+TRN-1612,2026-03-26,26,5,Unibank,MainAccount,withdraw,Utilities,145.95,0.015,2.19,0.055,350.00,-40789.74,-40937.88,0.00,58801.55,None,bill;monthly,-40938.07,1
+TRN-1613,2026-03-27,27,4,Unibank,MainAccount,loan,Electronics,349.46,0.015,0.00,0.055,350.00,-40937.88,-41287.34,0.00,59151.01,KreditEvi,installment;purchase,-41326.91,1
+TRN-1614,2026-03-28,28,3,Pasha Bank,MainAccount,deposit,Refund,118.12,0.008,0.00,0.050,350.00,-41287.34,-41169.22,0.00,59151.01,None,cashback;refund,-41188.71,1
+TRN-1615,2026-03-30,30,1,Pasha Bank,MainAccount,withdraw,Food,117.42,0.008,0.94,0.050,350.00,-41169.22,-41287.58,0.00,59151.01,None,grocery;daily,-41237.24,1
+TRN-1616,2026-03-30,30,1,ABB,MainAccount,withdraw,Entertainment,137.90,0.012,1.65,0.065,350.00,-41287.58,-41427.13,0.00,59151.01,None,leisure;weekend,-41475.04,1
+TRN-1617,2026-03-31,31,0,Unibank,MainAccount,withdraw,Transport,217.56,0.015,3.26,0.055,350.00,-41427.13,-41647.95,0.00,59151.01,None,commute;daily,-41594.99,1
+TRN-1618,2026-04-01,1,29,ABB,MainAccount,deposit,Bonus,215.93,0.012,0.00,0.065,350.00,-41647.95,-41432.02,0.00,59151.01,None,income;bonus,-41658.85,1
+TRN-1619,2026-04-03,3,27,Kapital Bank,MainAccount,deposit,Refund,244.76,0.010,0.00,0.000,350.00,-41432.02,-41187.26,0.00,59151.01,None,cashback;refund,-41352.96,1
+TRN-1620,2026-04-03,3,27,Unibank,MainAccount,withdraw,Transport,64.48,0.015,0.97,0.055,350.00,-41187.26,-41252.71,0.00,59151.01,None,commute;daily,-41489.20,1
+TRN-1621,2026-04-04,4,26,Pasha Bank,MainAccount,loan,Emergency,220.11,0.008,0.00,0.050,350.00,-41252.71,-41472.82,0.00,59371.12,OneClick,urgent;personal,-41628.51,1
+TRN-1622,2026-04-04,4,26,Pasha Bank,MainAccount,withdraw,Healthcare,85.28,0.008,0.68,0.050,350.00,-41472.82,-41558.78,0.00,59371.12,None,medical;urgent,-41818.73,1
+TRN-1623,2026-04-04,4,26,Kapital Bank,MainAccount,deposit,Freelance,131.07,0.010,0.00,0.000,350.00,-41558.78,-41427.71,0.00,59371.12,None,income;side,-41641.60,1
+TRN-1624,2026-04-06,6,24,ABB,MainAccount,withdraw,Entertainment,170.21,0.012,2.04,0.065,350.00,-41427.71,-41599.96,0.00,59371.12,None,leisure;weekend,-41874.53,1
+TRN-1625,2026-04-06,6,24,ABB,MainAccount,withdraw,Utilities,84.61,0.012,1.02,0.065,350.00,-41599.96,-41685.59,0.00,59371.12,None,bill;monthly,-41808.65,1
+TRN-1626,2026-04-07,7,23,ABB,MainAccount,loan,Electronics,230.09,0.012,0.00,0.065,350.00,-41685.59,-41915.68,0.00,59601.21,ExpressKredit,installment;purchase,-42151.79,1
+TRN-1627,2026-04-08,8,22,Unibank,MainAccount,withdraw,Healthcare,132.55,0.015,1.99,0.055,350.00,-41915.68,-42050.22,0.00,59601.21,None,medical;urgent,-42102.26,1
+TRN-1628,2026-04-10,10,20,Unibank,MainAccount,withdraw,Utilities,115.10,0.015,1.73,0.055,350.00,-42050.22,-42167.05,0.00,59601.21,None,bill;monthly,-42222.83,1
+TRN-1629,2026-04-10,10,20,Pasha Bank,MainAccount,withdraw,Shopping,21.35,0.008,0.17,0.050,350.00,-42167.05,-42188.57,0.00,59601.21,None,retail;lifestyle,-42247.93,1
+TRN-1630,2026-04-12,12,18,Kapital Bank,MainAccount,withdraw,Transport,95.93,0.010,0.96,0.000,350.00,-42188.57,-42285.46,0.00,59601.21,None,commute;daily,-42404.72,1
+TRN-1631,2026-04-13,13,17,Pasha Bank,MainAccount,loan,Emergency,372.63,0.008,0.00,0.050,350.00,-42285.46,-42658.09,0.00,59973.84,BankLoan,urgent;personal,-42832.78,1
+TRN-1632,2026-04-13,13,17,Kapital Bank,MainAccount,loan,Utilities,101.65,0.010,0.00,0.000,350.00,-42658.09,-42759.74,0.00,60075.49,KreditEvi,urgent;bill,-42967.71,1
+TRN-1633,2026-04-15,15,15,Kapital Bank,MainAccount,loan,Utilities,145.29,0.010,0.00,0.000,350.00,-42759.74,-42905.03,0.00,60220.78,BankLoan,urgent;bill,-42981.49,1
+TRN-1634,2026-04-16,16,14,Pasha Bank,MainAccount,loan,Rent,234.16,0.008,0.00,0.050,350.00,-42905.03,-43139.19,0.00,60454.94,ManaTO,housing;monthly,-43234.07,1
+TRN-1635,2026-04-17,17,13,ABB,MainAccount,deposit,Bonus,414.90,0.012,0.00,0.065,350.00,-43139.19,-42724.29,0.00,60454.94,None,income;bonus,-42811.41,1
+TRN-1636,2026-04-18,18,12,Unibank,MainAccount,withdraw,Healthcare,164.06,0.015,2.46,0.055,350.00,-42724.29,-42890.81,0.00,60454.94,None,medical;urgent,-43051.72,1
+TRN-1637,2026-04-19,19,11,ABB,CardAccount,loan,Utilities,234.24,0.012,0.00,0.065,350.00,-42890.81,-43125.05,0.00,60689.18,ExpressKredit,urgent;bill,-43255.90,1
+TRN-1638,2026-04-19,19,11,Unibank,MainAccount,withdraw,Transport,209.18,0.015,3.14,0.055,350.00,-43125.05,-43337.37,0.00,60689.18,None,commute;daily,-43427.77,1
+TRN-1639,2026-04-21,21,9,ABB,CardAccount,loan,Emergency,219.96,0.012,0.00,0.065,350.00,-43337.37,-43557.33,0.00,60909.14,BankLoan,urgent;personal,-43656.83,1
+TRN-1640,2026-04-22,22,8,Kapital Bank,CardAccount,loan,Rent,106.69,0.010,0.00,0.000,350.00,-43557.33,-43664.02,0.00,61015.83,OneClick,housing;monthly,-43655.68,1
+TRN-1641,2026-04-23,23,7,Kapital Bank,MainAccount,loan,Utilities,306.39,0.010,0.00,0.000,350.00,-43664.02,-43970.41,0.00,61322.22,OneClick,urgent;bill,-44116.66,1
+TRN-1642,2026-04-23,23,7,Unibank,CardAccount,loan,Electronics,369.94,0.015,0.00,0.055,350.00,-43970.41,-44340.35,0.00,61692.16,ExpressKredit,installment;purchase,-44506.73,1
+TRN-1643,2026-04-23,23,7,Unibank,CardAccount,transfer_to_savings,Savings,22.89,0.015,0.34,0.055,350.00,-44340.35,-44363.58,22.89,61692.16,None,saving;transfer,-44511.82,1
+TRN-1644,2026-04-24,24,6,Pasha Bank,MainAccount,loan,Electronics,266.04,0.008,0.00,0.050,350.00,-44363.58,-44629.62,0.00,61958.20,OneClick,installment;purchase,-44745.14,1
+TRN-1645,2026-04-24,24,6,Unibank,MainAccount,loan,Utilities,331.87,0.015,0.00,0.055,350.00,-44629.62,-44961.49,0.00,62290.07,KreditEvi,urgent;bill,-44964.33,1
+TRN-1646,2026-04-24,24,6,Kapital Bank,MainAccount,loan,Utilities,279.05,0.010,0.00,0.000,350.00,-44961.49,-45240.54,0.00,62569.12,ExpressKredit,urgent;bill,-45379.75,1
+TRN-1647,2026-04-26,26,4,Unibank,MainAccount,withdraw,Shopping,51.72,0.015,0.78,0.055,350.00,-45240.54,-45293.04,0.00,62569.12,None,retail;lifestyle,-45393.11,1
+TRN-1648,2026-04-26,26,4,ABB,MainAccount,withdraw,Utilities,85.16,0.012,1.02,0.065,350.00,-45293.04,-45379.22,0.00,62569.12,None,bill;monthly,-45422.59,1
+TRN-1649,2026-04-27,27,3,Kapital Bank,CardAccount,loan,Rent,418.62,0.010,0.00,0.000,350.00,-45379.22,-45797.84,0.00,62987.74,BankLoan,housing;monthly,-45854.08,1
+TRN-1650,2026-04-28,28,2,Unibank,CardAccount,loan,Utilities,417.41,0.015,0.00,0.055,350.00,-45797.84,-46215.25,0.00,63405.15,ExpressKredit,urgent;bill,-46171.61,1

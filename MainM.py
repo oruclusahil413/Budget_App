@@ -2,7 +2,6 @@ from Account import MainAccount, SavingsAccount
 from Banks import Unibank, KapitalBank, ABB, PashaBank
 from Withdraw import Withdraw
 
-
 def select_bank():
     banks = {
         "1": Unibank(),
