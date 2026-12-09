@@ -1,6 +1,6 @@
 class DataModel:
-    def __init__(self,amount,description="",date,
-                 op_type,category,transfer_number,tags):
+    def __init__(self, amount, date, op_type, category,
+                 transfer_number, tags, description=""):
         self.amount = amount
         self.description = description
         self.date = date
@@ -8,5 +8,3 @@ class DataModel:
         self.category = category
         self.transfer_number = transfer_number
         self.tags = tags
-
-
